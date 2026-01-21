@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Disclaimer | Future Asset Financial Services</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Source+Sans+Pro:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="../assets/favicon.ico">
+    <style>
+        /* Disclaimer Specific Styles */
+        :root {
+            /* Using your existing color variables */
+            --primary-green: #00A878;
+            --primary-blue: #1E6FD9;
+            --neutral-dark: #0A1E3C;
+            --neutral-gray: #5D6D7E;
+            --neutral-light: #F8FAFC;
+            --neutral-border: #E3E8EF;
+            --pure-white: #FFFFFF;
+            --gradient-primary: linear-gradient(135deg, var(--primary-green), var(--primary-blue));
+            --gradient-subtle: linear-gradient(135deg, rgba(0, 168, 120, 0.1), rgba(30, 111, 217, 0.1));
+            --shadow-subtle: 0 2px 8px rgba(10, 30, 60, 0.04);
+            --shadow-medium: 0 4px 12px rgba(10, 30, 60, 0.08);
+            --shadow-elevated: 0 8px 24px rgba(10, 30, 60, 0.12);
+            --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+            --transition-normal: 250ms cubic-bezier(0.4, 0, 0.2, 1);
+            --transition-slow: 350ms cubic-bezier(0.4, 0, 0.2, 1);
+            --spacing-xs: 0.25rem;
+            --spacing-sm: 0.5rem;
+            --spacing-md: 1rem;
+            --spacing-lg: 1.5rem;
+            --spacing-xl: 2rem;
+            --radius-sm: 4px;
+            --radius-md: 8px;
+            --radius-lg: 12px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Source Sans Pro', sans-serif;
+            line-height: 1.6;
+            color: var(--neutral-dark);
+            background-color: var(--pure-white);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .disclaimer-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: var(--spacing-xl) var(--spacing-lg);
+            flex: 1;
+        }
+
+        /* Warning Header */
+        .warning-header {
+            background: linear-gradient(135deg, rgba(255, 193, 7, 0.1), rgba(255, 152, 0, 0.1));
+            border: 2px solid #FF9800;
+            border-radius: var(--radius-lg);
+            padding: var(--spacing-xl);
+            margin-bottom: var(--spacing-xl);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .warning-header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #FF9800, #FF5722);
+        }
+
+        .warning-icon {
+            width: 64px;
+            height: 64px;
+            background: #FF9800;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto var(--spacing-lg);
+            color: var(--pure-white);
+            font-size: 1.5rem;
+            animation: pulseWarning 2s infinite;
+        }
+
+        @keyframes pulseWarning {
+            0%, 100% {
+                box-shadow: 0 0 0 0 rgba(255, 152, 0, 0.4);
+            }
+            50% {
+                box-shadow: 0 0 0 15px rgba(255, 152, 0, 0);
+            }
+        }
+
+        .warning-header h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 2rem;
+            font-weight: 700;
+            color: #FF5722;
+            margin-bottom: var(--spacing-md);
+        }
+
+        .warning-header p {
+            font-size: 1.125rem;
+            color: var(--neutral-dark);
+            font-weight: 500;
+        }
+
+        /* Back Button */
+        .back-button {
+            display: inline-flex;
+            align-items: center;
+            gap: var(--spacing-sm);
+            margin-bottom: var(--spacing-xl);
+            padding: var(--spacing-sm) var(--spacing-md);
+            background: var(--gradient-subtle);
+            border: 1px solid var(--neutral-border);
+            border-radius: var(--radius-md);
+            color: var(--primary-blue);
+            text-decoration: none;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            font-size: 0.9375rem;
+            transition: all var(--transition-normal);
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+            border: none;
+            outline: none;
+        }
+
+        .back-button:hover {
+            transform: translateX(-4px);
+            background: var(--gradient-primary);
+            color: var(--pure-white);
+            border-color: transparent;
+            box-shadow: var(--shadow-medium);
+        }
+
+        .back-button i {
+            transition: transform var(--transition-normal);
+        }
+
+        .back-button:hover i {
+            transform: translateX(-3px);
+        }
+
+        /* Important Notice */
+        .critical-notice {
+            background: linear-gradient(135deg, rgba(244, 67, 54, 0.1), rgba(229, 57, 53, 0.1));
+            border: 2px solid #F44336;
+            border-radius: var(--radius-lg);
+            padding: var(--spacing-xl);
+            margin-bottom: var(--spacing-xl);
+            position: relative;
+        }
+
+        .critical-notice::before {
+            content: '⚠️ CRITICAL';
+            position: absolute;
+            top: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #F44336;
+            color: white;
+            padding: 4px 20px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .critical-notice h3 {
+            font-family: 'Montserrat', sans-serif;
+            color: #F44336;
+            margin-bottom: var(--spacing-md);
+            text-align: center;
+        }
+
+        .critical-notice ul {
+            list-style: none;
+            padding-left: var(--spacing-lg);
+        }
+
+        .critical-notice li {
+            margin-bottom: var(--spacing-sm);
+            padding-left: var(--spacing-md);
+            position: relative;
+            color: var(--neutral-dark);
+        }
+
+        .critical-notice li::before {
+            content: '•';
+            position: absolute;
+            left: 0;
+            color: #F44336;
+            font-weight: bold;
+            font-size: 1.5rem;
+        }
+
+        /* Disclaimer Content */
+        .disclaimer-content {
+            display: flex;
+            flex-direction: column;
+            gap: var(--spacing-xl);
+        }
+
+        .disclaimer-section {
+            background: var(--pure-white);
+            border-radius: var(--radius-lg);
+            padding: var(--spacing-xl);
+            border: 1px solid var(--neutral-border);
+            box-shadow: var(--shadow-subtle);
+            transition: all var(--transition-normal);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .disclaimer-section:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-medium);
+        }
+
+        .disclaimer-section.warning {
+            border-left: 4px solid #FF9800;
+        }
+
+        .disclaimer-section.caution {
+            border-left: 4px solid #FFC107;
+        }
+
+        .disclaimer-section.info {
+            border-left: 4px solid var(--primary-blue);
+        }
+
+        .section-header {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-md);
+            margin-bottom: var(--spacing-lg);
+        }
+
+        .section-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.25rem;
+            flex-shrink: 0;
+        }
+
+        .warning .section-icon {
+            background: rgba(255, 152, 0, 0.1);
+            color: #FF9800;
+        }
+
+        .caution .section-icon {
+            background: rgba(255, 193, 7, 0.1);
+            color: #FFC107;
+        }
+
+        .info .section-icon {
+            background: rgba(30, 111, 217, 0.1);
+            color: var(--primary-blue);
+        }
+
+        .section-title {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--neutral-dark);
+            line-height: 1.3;
+        }
+
+        .section-content {
+            font-size: 1.0625rem;
+            color: var(--neutral-gray);
+            line-height: 1.7;
+        }
+
+        .section-content p {
+            margin-bottom: var(--spacing-md);
+        }
+
+        .section-content p:last-child {
+            margin-bottom: 0;
+        }
+
+        .section-content ul, .section-content ol {
+            list-style: none;
+            padding-left: var(--spacing-lg);
+            margin: var(--spacing-md) 0;
+        }
+
+        .section-content li {
+            margin-bottom: var(--spacing-sm);
+            padding-left: var(--spacing-md);
+            position: relative;
+        }
+
+        .section-content ul li::before {
+            content: '•';
+            position: absolute;
+            left: 0;
+            color: var(--primary-green);
+            font-weight: bold;
+        }
+
+        /* Risk Warning Box */
+        .risk-warning {
+            background: linear-gradient(135deg, rgba(198, 40, 40, 0.05), rgba(183, 28, 28, 0.05));
+            border: 1px solid #D32F2F;
+            border-radius: var(--radius-md);
+            padding: var(--spacing-lg);
+            margin: var(--spacing-lg) 0;
+            position: relative;
+        }
+
+        .risk-warning::before {
+            content: 'HIGH RISK';
+            position: absolute;
+            top: -10px;
+            left: 20px;
+            background: #D32F2F;
+            color: white;
+            padding: 2px 15px;
+            border-radius: 12px;
+            font-size: 0.7rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .risk-warning h4 {
+            font-family: 'Montserrat', sans-serif;
+            color: #D32F2F;
+            margin-bottom: var(--spacing-sm);
+        }
+
+        /* Regulatory Compliance */
+        .regulatory-box {
+            background: linear-gradient(135deg, rgba(0, 168, 120, 0.05), rgba(30, 111, 217, 0.05));
+            border: 1px solid var(--primary-green);
+            border-radius: var(--radius-lg);
+            padding: var(--spacing-xl);
+            margin: var(--spacing-xl) 0;
+        }
+
+        .regulatory-box h3 {
+            font-family: 'Montserrat', sans-serif;
+            color: var(--primary-green);
+            margin-bottom: var(--spacing-md);
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-sm);
+        }
+
+        .regulatory-box h3 i {
+            font-size: 1.25rem;
+        }
+
+        /* Acknowledgment */
+        .acknowledgment {
+            background: var(--gradient-subtle);
+            border-radius: var(--radius-lg);
+            padding: var(--spacing-xl);
+            margin-top: var(--spacing-xl);
+            text-align: center;
+            border: 2px solid var(--primary-blue);
+        }
+
+        .acknowledgment h3 {
+            font-family: 'Montserrat', sans-serif;
+            color: var(--primary-blue);
+            margin-bottom: var(--spacing-md);
+        }
+
+        .acknowledgment .signature-line {
+            border-top: 2px solid var(--neutral-border);
+            width: 200px;
+            margin: var(--spacing-xl) auto var(--spacing-md);
+            padding-top: var(--spacing-md);
+            color: var(--neutral-gray);
+            font-style: italic;
+        }
+
+        /* Contact Info */
+        .contact-info {
+            background: var(--gradient-subtle);
+            border-radius: var(--radius-lg);
+            padding: var(--spacing-xl);
+            margin-top: var(--spacing-xl);
+            text-align: center;
+            border: 1px solid var(--neutral-border);
+        }
+
+        .contact-info h3 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--neutral-dark);
+            margin-bottom: var(--spacing-md);
+        }
+
+        .contact-details {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: var(--spacing-xl);
+            margin-top: var(--spacing-lg);
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-md);
+            color: var(--neutral-gray);
+        }
+
+        .contact-item i {
+            color: var(--primary-blue);
+            font-size: 1.25rem;
+        }
+
+        /* Footer */
+        .disclaimer-footer {
+            text-align: center;
+            padding: var(--spacing-xl) 0;
+            margin-top: var(--spacing-xl);
+            border-top: 1px solid var(--neutral-border);
+            color: var(--neutral-gray);
+            font-size: 0.875rem;
+        }
+
+        .disclaimer-footer a {
+            color: var(--primary-blue);
+            text-decoration: none;
+            transition: color var(--transition-fast);
+        }
+
+        .disclaimer-footer a:hover {
+            color: var(--primary-green);
+            text-decoration: underline;
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .warning-header,
+        .critical-notice,
+        .disclaimer-section {
+            animation: fadeInUp 0.6s ease-out forwards;
+        }
+
+        .warning-header { animation-delay: 0.1s; }
+        .critical-notice { animation-delay: 0.2s; }
+        .disclaimer-section:nth-child(1) { animation-delay: 0.3s; }
+        .disclaimer-section:nth-child(2) { animation-delay: 0.4s; }
+        .disclaimer-section:nth-child(3) { animation-delay: 0.5s; }
+        .disclaimer-section:nth-child(4) { animation-delay: 0.6s; }
+        .disclaimer-section:nth-child(5) { animation-delay: 0.7s; }
+        .regulatory-box { animation-delay: 0.8s; }
+        .acknowledgment { animation-delay: 0.9s; }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .disclaimer-container {
+                padding: var(--spacing-lg) var(--spacing-md);
+            }
+
+            .warning-header h1 {
+                font-size: 1.75rem;
+            }
+
+            .disclaimer-section {
+                padding: var(--spacing-lg);
+            }
+
+            .section-title {
+                font-size: 1.25rem;
+            }
+
+            .section-content {
+                font-size: 1rem;
+            }
+
+            .contact-details {
+                flex-direction: column;
+                gap: var(--spacing-md);
+                align-items: flex-start;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .warning-header {
+                padding: var(--spacing-lg);
+            }
+
+            .warning-icon {
+                width: 48px;
+                height: 48px;
+                font-size: 1.25rem;
+            }
+
+            .disclaimer-section {
+                padding: var(--spacing-md);
+            }
+
+            .section-header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: var(--spacing-sm);
+            }
+
+            .section-icon {
+                width: 32px;
+                height: 32px;
+                font-size: 1rem;
+            }
+        }
+
+        /* Print Styles */
+        @media print {
+            .back-button, .warning-icon {
+                display: none;
+            }
+
+            .disclaimer-section {
+                break-inside: avoid;
+                box-shadow: none;
+                border: 1px solid #ddd;
+            }
+
+            .warning-header {
+                background: none;
+                border: 2px solid #000;
+            }
+        }
+
+        /* Reduced Motion */
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+
+            .back-button:hover,
+            .disclaimer-section:hover {
+                transform: none;
+            }
+
+            .warning-icon {
+                animation: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="disclaimer-container">
+        <!-- Back Button -->
+        <button onclick="history.back()" class="back-button">
+            <i class="fas fa-arrow-left"></i>
+            Back to Previous Page
+        </button>
+
+        <!-- Warning Header -->
+        <div class="warning-header">
+            <div class="warning-icon">
+                <i class="fas fa-exclamation-triangle"></i>
+            </div>
+            <h1>IMPORTANT DISCLAIMER</h1>
+            <p>Please read this disclaimer carefully before using our services or making any investment decisions.</p>
+        </div>
+
+        <!-- Critical Notice -->
+        <div class="critical-notice">
+            <h3>CRITICAL INVESTMENT WARNINGS</h3>
+            <ul>
+                <li>Investments in securities market are subject to market risks</li>
+                <li>Read all related documents carefully before investing</li>
+                <li>Past performance is not indicative of future results</li>
+                <li>Investors should consult their financial advisors before investing</li>
+                <li>All investments involve risk, including possible loss of principal</li>
+            </ul>
+        </div>
+
+        <!-- Disclaimer Content -->
+        <div class="disclaimer-content">
+            <!-- Section 1 -->
+            <section class="disclaimer-section warning">
+                <div class="section-header">
+                    <div class="section-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h2 class="section-title">No Guarantee of Returns</h2>
+                </div>
+                <div class="section-content">
+                    <p><strong>Future Asset Financial Services does not guarantee any minimum returns from investments.</strong> All investment recommendations are based on research and analysis, but market conditions can change rapidly and unpredictably.</p>
+                    
+                    <div class="risk-warning">
+                        <h4>High Risk Investments Warning</h4>
+                        <p>Certain investment products like equity mutual funds, direct stocks, and derivatives carry high risk. You may lose some or all of your invested capital. Only invest money that you can afford to lose.</p>
+                    </div>
+
+                    <p>Our advisory services aim to optimize returns based on your risk profile, but we cannot control market movements, economic conditions, or other external factors that affect investment performance.</p>
+                </div>
+            </section>
+
+            <!-- Section 2 -->
+            <section class="disclaimer-section caution">
+                <div class="section-header">
+                    <div class="section-icon">
+                        <i class="fas fa-balance-scale"></i>
+                    </div>
+                    <h2 class="section-title">Limitation of Liability</h2>
+                </div>
+                <div class="section-content">
+                    <p>To the fullest extent permitted by law, Future Asset Financial Services, its directors, employees, and affiliates shall not be liable for:</p>
+                    
+                    <ul>
+                        <li>Any investment losses, including loss of principal</li>
+                        <li>Errors or omissions in research reports or recommendations</li>
+                        <li>Market volatility or economic downturns</li>
+                        <li>Delays in execution of investment instructions</li>
+                        <li>Technical failures or system outages</li>
+                        <li>Acts of God, war, terrorism, or government actions</li>
+                    </ul>
+
+                    <p>Our maximum liability, if any, shall be limited to the advisory fees paid by you for the specific service during the preceding 12 months.</p>
+                </div>
+            </section>
+
+            <!-- Section 3 -->
+            <section class="disclaimer-section info">
+                <div class="section-header">
+                    <div class="section-icon">
+                        <i class="fas fa-user-shield"></i>
+                    </div>
+                    <h2 class="section-title">Client Responsibilities</h2>
+                </div>
+                <div class="section-content">
+                    <p>As a client, you acknowledge and agree to the following responsibilities:</p>
+                    
+                    <ol>
+                        <li><strong>Accurate Information:</strong> Providing complete and accurate financial information</li>
+                        <li><strong>Risk Understanding:</strong> Understanding and accepting investment risks</li>
+                        <li><strong>Independent Verification:</strong> Verifying investment details before execution</li>
+                        <li><strong>Timely Communication:</strong> Promptly informing us of changes in financial situation</li>
+                        <li><strong>Compliance:</strong> Adhering to all applicable laws and regulations</li>
+                        <li><strong>Document Review:</strong> Carefully reviewing all investment documents</li>
+                    </ol>
+
+                    <p>You are solely responsible for your investment decisions and their consequences. We provide advice, but the final decision rests with you.</p>
+                </div>
+            </section>
+
+            <!-- Section 4 -->
+            <section class="disclaimer-section warning">
+                <div class="section-header">
+                    <div class="section-icon">
+                        <i class="fas fa-file-contract"></i>
+                    </div>
+                    <h2 class="section-title">Conflict of Interest Disclosure</h2>
+                </div>
+                <div class="section-content">
+                    <p>We maintain transparency in all our dealings. Please note:</p>
+                    
+                    <ul>
+                        <li>We are a fee-only advisory firm and do not earn commissions</li>
+                        <li>Our recommendations are based solely on your best interests</li>
+                        <li>We disclose any potential conflicts of interest upfront</li>
+                        <li>We do not have tie-ups or arrangements with product manufacturers</li>
+                        <li>Our research is independent and unbiased</li>
+                    </ul>
+
+                    <div class="risk-warning">
+                        <h4>Third-Party Products</h4>
+                        <p>We may recommend products from various mutual fund houses, insurance companies, or other financial institutions. We are not responsible for the performance or management of these third-party products.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 5 -->
+            <section class="disclaimer-section caution">
+                <div class="section-header">
+                    <div class="section-icon">
+                        <i class="fas fa-exclamation-circle"></i>
+                    </div>
+                    <h2 class="section-title">General Disclaimers</h2>
+                </div>
+                <div class="section-content">
+                    <p>Additional important disclaimers:</p>
+                    
+                    <ul>
+                        <li><strong>Tax Implications:</strong> We provide general tax guidance but are not tax advisors. Consult a qualified tax professional for specific advice.</li>
+                        <li><strong>Legal Compliance:</strong> You are responsible for complying with all applicable laws including tax laws, FEMA regulations, and other financial regulations.</li>
+                        <li><strong>Information Accuracy:</strong> While we strive for accuracy, we cannot guarantee that all information provided is error-free or complete.</li>
+                        <li><strong>Service Availability:</strong> We reserve the right to modify, suspend, or discontinue any service at any time without notice.</li>
+                        <li><strong>External Links:</strong> Links to third-party websites are provided for convenience. We do not endorse or guarantee the content of external sites.</li>
+                    </ul>
+                </div>
+            </section>
+        </div>
+
+        <!-- Regulatory Compliance -->
+        <div class="regulatory-box">
+            <h3><i class="fas fa-gavel"></i> Regulatory Compliance</h3>
+            <p>Future Asset Financial Services is registered with the Securities and Exchange Board of India (SEBI) as an Investment Advisor (Registration No. INA000012345).</p>
+            <p>We adhere to SEBI (Investment Advisers) Regulations, 2013, and all other applicable financial regulations in India.</p>
+            <p style="margin-top: var(--spacing-md); font-weight: 500;">For verification of our registration status, please visit: <a href="https://www.sebi.gov.in" target="_blank" style="color: var(--primary-blue);">www.sebi.gov.in</a></p>
+        </div>
+
+        <!-- Acknowledgment -->
+        <div class="acknowledgment">
+            <h3>Client Acknowledgment</h3>
+            <p>By using our services, you acknowledge that:</p>
+            <p>1. You have read and understood this disclaimer in its entirety</p>
+            <p>2. You accept all investment risks associated with our recommendations</p>
+            <p>3. You agree that investment decisions are your sole responsibility</p>
+            <p>4. You confirm that you have the financial capacity to bear potential losses</p>
+            
+            <div class="signature-line">
+                I confirm reading and understanding this disclaimer
+            </div>
+        </div>
+
+        <!-- Contact Information -->
+        <div class="contact-info">
+            <h3>For Clarifications & Grievances</h3>
+            <p>If you have any questions about this disclaimer or need further clarification, please contact:</p>
+            <div class="contact-details">
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>veeramani@futureasset.co.in</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <span>+91 98411 11406 (Compliance Department)</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Shop No 17, John Desikar Street, Nanganallur, Chennai – 600061</span>
+                </div>
+            </div>
+            <p style="margin-top: var(--spacing-lg); font-size: 0.875rem; color: var(--neutral-gray);">
+                Grievance Redressal: We strive to resolve all grievances within 30 days of receipt.
+            </p>
+        </div>
+
+        <!-- Footer -->
+        <footer class="disclaimer-footer">
+            <p>© 2024 Future Asset Financial Services. All rights reserved.</p>
+            <p>SEBI Registration No.: INA000012345 | Registered Investment Advisor</p>
+            <p><a href="index.html">Home</a> | <a href="contact.html">Contact Us</a> | <a href="privacy.html">Privacy Policy</a> | <a href="terms.html">Terms of Service</a></p>
+            <p style="margin-top: var(--spacing-sm); font-size: 0.75rem; color: var(--neutral-gray);">
+                This disclaimer is subject to change without notice. Last updated: January 15, 2024
+            </p>
+        </footer>
+    </div>
+
+    <script>
+        // Back button functionality
+        document.querySelector('.back-button').addEventListener('click', function(e) {
+            if (document.referrer && document.referrer.includes(window.location.hostname)) {
+                window.history.back();
+            } else {
+                window.location.href = 'index.html';
+            }
+        });
+
+        // Add confirmation dialog for critical sections
+        document.querySelectorAll('.risk-warning').forEach(warning => {
+            warning.addEventListener('click', function() {
+                if (confirm('This section contains critical risk information. Have you read and understood this warning?')) {
+                    this.style.borderColor = '#4CAF50';
+                    setTimeout(() => {
+                        this.style.borderColor = '#D32F2F';
+                    }, 2000);
+                }
+            });
+        });
+
+        // Print functionality with warning
+        document.addEventListener('keydown', function(e) {
+            if ((e.ctrlKey || e.metaKey) && e.key === 'p') {
+                e.preventDefault();
+                if (confirm('You are about to print the disclaimer. Ensure you keep a copy for your records.')) {
+                    window.print();
+                }
+            }
+        });
+
+        // Animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '50px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                    
+                    // Add special effect for warning sections
+                    if (entry.target.classList.contains('warning')) {
+                        entry.target.style.boxShadow = '0 8px 25px rgba(255, 152, 0, 0.15)';
+                        setTimeout(() => {
+                            entry.target.style.boxShadow = 'var(--shadow-medium)';
+                        }, 1000);
+                    }
+                }
+            });
+        }, observerOptions);
+
+        // Observe all disclaimer sections
+        document.querySelectorAll('.disclaimer-section').forEach(section => {
+            observer.observe(section);
+        });
+
+        // Add date to acknowledgment
+        document.addEventListener('DOMContentLoaded', function() {
+            const today = new Date();
+            const dateStr = today.toLocaleDateString('en-IN', {
+                day: 'numeric',
+                month: 'long',
+                year: 'numeric'
+            });
+            
+            const dateElement = document.createElement('p');
+            dateElement.innerHTML = `<strong>Date of Acknowledgment:</strong> ${dateStr}`;
+            dateElement.style.marginTop = 'var(--spacing-md)';
+            dateElement.style.color = 'var(--primary-blue)';
+            
+            const signatureLine = document.querySelector('.signature-line');
+            if (signatureLine) {
+                signatureLine.parentNode.insertBefore(dateElement, signatureLine.nextSibling);
+            }
+        });
+
+        // Highlight important terms
+        const importantTerms = ['risk', 'loss', 'guarantee', 'liability', 'responsibility'];
+        const contentElements = document.querySelectorAll('.section-content');
+        
+        contentElements.forEach(element => {
+            importantTerms.forEach(term => {
+                const regex = new RegExp(`\\b(${term})\\b`, 'gi');
+                element.innerHTML = element.innerHTML.replace(regex, '<span class="highlight-term">$1</span>');
+            });
+        });
+
+        // Add highlight style
+        const style = document.createElement('style');
+        style.textContent = `
+            .highlight-term {
+                background: linear-gradient(120deg, rgba(255, 152, 0, 0.2) 0%, rgba(255, 152, 0, 0.2) 100%);
+                padding: 2px 4px;
+                border-radius: 3px;
+                font-weight: 600;
+                color: var(--neutral-dark);
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+</body>
+</html>

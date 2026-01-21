@@ -1,0 +1,567 @@
+/* Services Overview Section - FIXED TEXT VISIBILITY */
+.services-section {
+    padding: 100px 0;
+    background: #ffffff;
+    position: relative;
+    overflow: hidden;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Section Header - FIXED (No opacity/transform hiding text) */
+.section-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.section-header h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #0A1E3C;
+    margin-bottom: 15px;
+    position: relative;
+    display: inline-block;
+}
+
+.section-header h2::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 4px;
+    background: linear-gradient(90deg, #018a42, #0242a4);
+    border-radius: 2px;
+}
+
+.section-header p {
+    font-size: 1.1rem;
+    color: #5D6D7E;
+    max-width: 600px;
+    margin: 20px auto 0;
+    line-height: 1.6;
+}
+
+/* Services Grid */
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+@media (max-width: 992px) {
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 576px) {
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Service Card - FIXED (No opacity/transform hiding text) */
+.service-card {
+    background: white;
+    border-radius: 16px;
+    padding: 40px 30px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+    border: 1px solid rgba(2, 66, 164, 0.1);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.service-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(90deg, #018a42, #0242a4);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.4s ease;
+}
+
+.service-card:hover::before {
+    transform: scaleX(1);
+}
+
+/* Service Icon */
+.service-icon {
+    width: 70px;
+    height: 70px;
+    background: linear-gradient(135deg, rgba(1, 138, 66, 0.1), rgba(2, 66, 164, 0.1));
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 25px;
+    color: #0242a4;
+    font-size: 1.8rem;
+    transition: all 0.4s ease;
+}
+
+.service-card:hover .service-icon {
+    transform: scale(1.1);
+    box-shadow: 0 10px 20px rgba(1, 138, 66, 0.2);
+    background: linear-gradient(135deg, rgba(1, 138, 66, 0.2), rgba(2, 66, 164, 0.2));
+}
+
+/* Service Content - FIXED (Text always visible) */
+.service-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.service-content h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: #0A1E3C;
+    margin-bottom: 15px;
+    line-height: 1.3;
+}
+
+.service-content p {
+    font-size: 1rem;
+    color: #5D6D7E;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    flex: 1;
+}
+
+/* View Details Link */
+.service-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: #0242a4;
+    text-decoration: none;
+    padding: 10px 0;
+    position: relative;
+    transition: all 0.3s ease;
+    margin-top: auto;
+}
+
+.service-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(90deg, #018a42, #0242a4);
+    transition: width 0.3s ease;
+}
+
+.service-link:hover {
+    color: #018a42;
+    gap: 12px;
+}
+
+.service-link:hover::after {
+    width: 100%;
+}
+
+.service-link i {
+    font-size: 0.9rem;
+    transition: transform 0.3s ease;
+}
+
+.service-link:hover i {
+    transform: translateX(5px);
+}
+
+/* Add subtle animation on page load */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Apply animation only to cards, not text */
+.service-card {
+    animation: fadeIn 0.8s ease-out forwards;
+}
+
+.service-card:nth-child(1) { animation-delay: 0.1s; }
+.service-card:nth-child(2) { animation-delay: 0.2s; }
+.service-card:nth-child(3) { animation-delay: 0.3s; }
+.service-card:nth-child(4) { animation-delay: 0.4s; }
+.service-card:nth-child(5) { animation-delay: 0.5s; }
+.service-card:nth-child(6) { animation-delay: 0.6s; }
+
+/* Responsive Adjustments */
+@media (max-width: 1200px) {
+    .services-section {
+        padding: 80px 0;
+    }
+    
+    .section-header h2 {
+        font-size: 2.2rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .services-section {
+        padding: 60px 0;
+    }
+    
+    .section-header h2 {
+        font-size: 1.8rem;
+    }
+    
+    .section-header p {
+        font-size: 1rem;
+    }
+    
+    .service-card {
+        padding: 30px 25px;
+    }
+    
+    .service-icon {
+        width: 60px;
+        height: 60px;
+        font-size: 1.5rem;
+        margin-bottom: 20px;
+    }
+    
+    .service-content h3 {
+        font-size: 1.2rem;
+    }
+    
+    .service-content p {
+        font-size: 0.95rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .services-grid {
+        gap: 20px;
+    }
+    
+    .service-card {
+        padding: 25px 20px;
+    }
+    
+    .service-icon {
+        width: 55px;
+        height: 55px;
+        font-size: 1.4rem;
+    }
+    
+    .service-content h3 {
+        font-size: 1.1rem;
+    }
+    
+    .service-content p {
+        font-size: 0.9rem;
+        margin-bottom: 20px;
+    }
+}
+
+/* Ensure all text is visible and readable */
+.service-content h3,
+.service-content p,
+.service-link {
+    opacity: 1 !important;
+    visibility: visible !important;
+    color: inherit !important;
+}
+
+/* Card hover background effect */
+.service-card:hover {
+    background: linear-gradient(145deg, #ffffff, #f8fafc);
+}
+
+/* Accessibility focus styles */
+.service-card:focus-within {
+    outline: 2px solid #0242a4;
+    outline-offset: 2px;
+}
+
+.service-link:focus-visible {
+    outline: 2px solid #018a42;
+    outline-offset: 4px;
+    border-radius: 4px;
+}
+
+/* Background decoration */
+.services-section::after {
+    content: '';
+    position: absolute;
+    bottom: -100px;
+    right: -100px;
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle, rgba(2, 66, 164, 0.03) 0%, transparent 70%);
+    z-index: 0;
+}
+
+.services-grid {
+    position: relative;
+    z-index: 1;
+}
+
+/* Add these to your existing services-section CSS */
+
+/* Scroll-triggered animations */
+.service-card {
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    opacity: 0;
+    transform: translateY(50px);
+}
+
+.service-card.animate-in {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Staggered animation delays for cards */
+.service-card:nth-child(1) { transition-delay: 0.1s; }
+.service-card:nth-child(2) { transition-delay: 0.2s; }
+.service-card:nth-child(3) { transition-delay: 0.3s; }
+.service-card:nth-child(4) { transition-delay: 0.4s; }
+.service-card:nth-child(5) { transition-delay: 0.5s; }
+.service-card:nth-child(6) { transition-delay: 0.6s; }
+
+/* Icon animation on scroll */
+.service-card.animate-in .service-icon {
+    animation: iconPop 0.6s ease-out 0.3s forwards;
+}
+
+@keyframes iconPop {
+    0% {
+        transform: scale(0.8);
+        opacity: 0.5;
+    }
+    70% {
+        transform: scale(1.1);
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* Text reveal animation */
+.service-card.animate-in .service-content h3 {
+    animation: textReveal 0.8s ease-out 0.4s forwards;
+    opacity: 0;
+    transform: translateY(10px);
+}
+
+.service-card.animate-in .service-content p {
+    animation: textReveal 0.8s ease-out 0.6s forwards;
+    opacity: 0;
+    transform: translateY(10px);
+}
+
+.service-card.animate-in .service-link {
+    animation: textReveal 0.8s ease-out 0.8s forwards;
+    opacity: 0;
+    transform: translateY(10px);
+}
+
+@keyframes textReveal {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Floating effect for cards that are in view */
+.service-card.animate-in {
+    animation: cardFloat 6s ease-in-out infinite 1s;
+}
+
+@keyframes cardFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+/* Gradient border animation on scroll */
+.service-card.animate-in::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    border-radius: 16px;
+    padding: 2px;
+    background: linear-gradient(135deg, #018a42, #0242a4);
+    -webkit-mask: 
+        linear-gradient(#fff 0 0) content-box, 
+        linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    opacity: 0;
+    animation: borderReveal 1s ease-out 0.5s forwards;
+}
+
+@keyframes borderReveal {
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Section header animation on scroll */
+.section-header.animate-in h2 {
+    animation: titleGlow 2s ease-out forwards;
+}
+
+@keyframes titleGlow {
+    0% {
+        text-shadow: 0 0 0 rgba(1, 138, 66, 0);
+    }
+    50% {
+        text-shadow: 0 0 20px rgba(1, 138, 66, 0.3);
+    }
+    100% {
+        text-shadow: 0 0 0 rgba(1, 138, 66, 0);
+    }
+}
+
+.section-header.animate-in p {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 0.8s ease-out 0.3s forwards;
+}
+
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Counter animation for trust indicators */
+.trust-counter {
+    display: inline-block;
+    font-weight: 700;
+    color: #0242a4;
+}
+
+.trust-counter.animate-in {
+    animation: countUp 2s ease-out forwards;
+}
+
+@keyframes countUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Hover effect enhancements for cards in view */
+.service-card.animate-in:hover {
+    transform: translateY(-15px) scale(1.02);
+    box-shadow: 
+        0 25px 50px rgba(0, 0, 0, 0.15),
+        0 0 50px rgba(1, 138, 66, 0.1);
+}
+
+.service-card.animate-in:hover .service-icon {
+    transform: scale(1.15) rotate(10deg);
+    background: linear-gradient(135deg, rgba(1, 138, 66, 0.3), rgba(2, 66, 164, 0.3));
+}
+
+/* Particle effect on scroll */
+.particle {
+    position: absolute;
+    width: 4px;
+    height: 4px;
+    background: #018a42;
+    border-radius: 50%;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.particle.animate-in {
+    animation: particleFloat 3s ease-out forwards;
+}
+
+@keyframes particleFloat {
+    0% {
+        opacity: 0;
+        transform: translateY(0) translateX(0);
+    }
+    10% {
+        opacity: 1;
+    }
+    90% {
+        opacity: 0.5;
+    }
+    100% {
+        opacity: 0;
+        transform: translateY(-100px) translateX(20px);
+    }
+}
+/* Counter animation */
+@keyframes countUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.trust-counter {
+    display: inline-block;
+    min-width: 1em;
+    text-align: center;
+}
+
+.trust-item.animate-in .trust-counter {
+    animation: countUp 0.8s ease-out forwards;
+    opacity: 0;
+}
+
+.trust-item.animate-in .trust-counter:nth-child(1) { animation-delay: 0.2s; }
+.trust-item.animate-in .trust-counter:nth-child(2) { animation-delay: 0.4s; }
+.trust-item.animate-in .trust-counter:nth-child(3) { animation-delay: 0.6s; }

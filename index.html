@@ -1,0 +1,954 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Future Asset Financial Services - Navigation</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Source+Sans+Pro:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="navbar.css">
+    <link rel="stylesheet" href="herosection.css">
+    <link rel="stylesheet" href="service.css">
+    <link rel="stylesheet" href="chooseus.css">
+    <link rel="stylesheet" href="cta.css">
+    <link rel="stylesheet" href="footer.css">
+    <link rel="stylesheet" href="loader.css">
+</head>
+<body>
+
+<!-- Preloader Section -->
+<div class="preloader" id="preloader">
+    <div class="preloader-container">
+        <!-- Logo Animation -->
+        <div class="logo-animation">
+            <div class="logo-circle">
+                <svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    
+                    <circle cx="40" cy="40" r="36" stroke="url(#preloader-gradient)" stroke-width="8" stroke-linecap="round"/>
+                    <path d="M20 20H60V60H20V20Z" fill="url(#preloader-gradient)" fill-opacity="0.3"/>
+                    <path d="M28 28H52V52H28V28Z" fill="url(#preloader-gradient)" fill-opacity="0.2"/>
+                </svg>
+            </div>
+        </div>
+
+        <!-- Loading Animation -->
+        <div class="loading-animation">
+            <!-- Progress Rings -->
+            <div class="progress-ring">
+                <div class="ring ring-1"></div>
+                <div class="ring ring-2"></div>
+                <div class="ring ring-3"></div>
+            </div>
+            
+            <!-- Growing Bars -->
+            <div class="growth-bars">
+                <div class="growth-bar" style="--delay: 0"></div>
+                <div class="growth-bar" style="--delay: 0.1"></div>
+                <div class="growth-bar" style="--delay: 0.2"></div>
+                <div class="growth-bar" style="--delay: 0.3"></div>
+                <div class="growth-bar" style="--delay: 0.4"></div>
+            </div>
+        </div>
+
+        <!-- Loading Text -->
+        <div class="loading-text">
+            <h2 class="company-name">Future Asset</h2>
+            <p class="company-subtitle">Financial Services</p>
+            <div class="loading-dots">
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+            <p class="loading-message">Securing Your Financial Future</p>
+        </div>
+
+        <!-- Progress Indicator -->
+        <div class="progress-indicator">
+            <div class="progress-track">
+                <div class="progress-fill"></div>
+            </div>
+            <div class="progress-percentage">0%</div>
+        </div>
+    </div>
+</div>
+
+    <!-- Sticky Navigation Bar -->
+    <header class="site-header">
+        <nav class="navbar" id="navbar">
+            <div class="container nav-container">
+               <!-- Replace the entire nav-logo section with this: -->
+            <a href="index.html" class="nav-logo">
+    <!-- Option 1: If you have an image logo -->
+   
+   <div class="logo-container">
+        <img src="logo.jpeg" alt="Logo" class="logo-icon">
+        <div class="logo-text">
+            <h1 class="client-name">Future Asset</h1>
+            <p class="client-tagline">Financial Services</p>
+        </div>
+    </div> 
+</a>
+                <!-- Desktop Navigation -->
+                <div class="desktop-nav">
+                    <ul class="nav-list">
+                        <li class="nav-item">
+                            <a href="index.html" class="nav-link">
+                                <span class="nav-icon"><i class="fas fa-home"></i></span>
+                                <span class="nav-text">Home</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="about.html" class="nav-link">
+                                <span class="nav-icon"><i class="fas fa-building"></i></span>
+                                <span class="nav-text">About</span>
+                            </a>
+                        </li>
+                        
+                        <!-- Services Dropdown -->
+                        <li class="nav-item dropdown" id="servicesDropdown">
+                            <button class="dropdown-toggle" id="desktopDropdownToggle">
+                                <span class="nav-icon"><i class="fas fa-chart-pie"></i></span>
+                                <span class="nav-text">Services</span>
+                                <span class="dropdown-arrow">
+                                    <i class="fas fa-chevron-down"></i>
+                                </span>
+                            </button>
+                            <ul class="dropdown-menu" id="desktopDropdownMenu">
+                                <li>
+                                    <a href="mutual-fund.html" class="dropdown-item">
+                                        <i class="fas fa-chart-line"></i>
+                                        Mutual Funds
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="fixed-deposits.html" class="dropdown-item">
+                                        <i class="fas fa-piggy-bank"></i>
+                                        Fixed Deposits
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="life-insurance.html" class="dropdown-item">
+                                        <i class="fas fa-shield-alt"></i>
+                                        Life Insurance
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="general-insurance.html" class="dropdown-item">
+                                        <i class="fas fa-car-crash"></i>
+                                        General Insurance
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="government-bonds.html" class="dropdown-item">
+                                        <i class="fas fa-landmark"></i>
+                                        GOI Bonds
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="tax-saving.html" class="dropdown-item">
+                                        <i class="fas fa-file-invoice-dollar"></i>
+                                        Tax Saving Schemes
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+                        
+                        <li class="nav-item">
+                            <a href="contact.html" class="nav-link">
+                                <span class="nav-icon"><i class="fas fa-phone"></i></span>
+                                <span class="nav-text">Contact</span>
+                            </a>
+                        </li>
+                         
+                        
+                    </ul>
+                   
+                </div>
+
+                <!-- Mobile Navigation Toggle -->
+                <button class="mobile-toggle" id="mobileToggle">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+            </div>
+        </nav>
+
+        <!-- Mobile Navigation (Now inside header) -->
+        <div class="mobile-nav" id="mobileNav">
+            <div class="mobile-nav-header">
+    <div class="mobile-logo">
+        <!-- Option 1: Client Logo Image -->
+        <img src="logo.jpeg" alt="future asset" class="mobile-client-logo">
+        <div class="logo-text">
+            <h1 class="client-name">Future Asset</h1>
+            <p class="client-tagline">Financial Services</p>
+        </div>
+        
+        <!-- Option 2: If you want just text -->
+        <!-- <span class="client-name-mobile">Your Client Name</span> -->
+        
+        <!-- Option 3: Keep SVG but update client name -->
+        <!-- 
+        <div class="logo-visual">
+            <div class="logo-gradient">
+                <svg width="32" height="32" viewBox="0 0 40 40">
+                    <path d="M20,5 L35,15 L35,35 L20,35 L5,25 L5,15 Z" fill="url(#logoGradient)" />
+                    <path d="M15,20 L25,20 L25,30 L15,30 Z" fill="#FFFFFF" opacity="0.9" />
+                </svg>
+            </div>
+        </div>
+        <span class="client-name-mobile">Your Client</span>
+        -->
+    </div>
+  
+                <button class="mobile-close" id="mobileClose">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            
+            <ul class="mobile-nav-list">
+                <li class="mobile-nav-item">
+                    <a href="index.html" class="mobile-nav-link">
+                        <i class="fas fa-home"></i>
+                        Home
+                    </a>
+                </li>
+                <li class="mobile-nav-item">
+                    <a href="about.html" class="mobile-nav-link">
+                        <i class="fas fa-building"></i>
+                        About
+                    </a>
+                </li>
+                
+                <!-- Mobile Services Dropdown -->
+                <li class="mobile-nav-item dropdown-item">
+                    <button class="mobile-dropdown-toggle" id="mobileDropdownToggle">
+                        <span>
+                            <i class="fas fa-chart-pie"></i>
+                            Services
+                        </span>
+                        <span class="mobile-dropdown-icon">
+                            <i class="fas fa-plus"></i>
+                        </span>
+                    </button>
+                    <ul class="mobile-dropdown-menu" id="mobileDropdownMenu">
+                        <li>
+                            <a href="mutual-fund.html" class="mobile-dropdown-link">
+                                Mutual Funds
+                            </a>
+                        </li>
+                        <li>
+                            <a href="fixed-deposits.html" class="mobile-dropdown-link">
+                                Fixed Deposits
+                            </a>
+                        </li>
+                        <li>
+                            <a href="life-insurance.html" class="mobile-dropdown-link">
+                                Life Insurance
+                            </a>
+                        </li>
+                        <li>
+                            <a href="general-insurance.html" class="mobile-dropdown-link">
+                                General Insurance
+                            </a>
+                        </li>
+                        <li>
+                            <a href="government-bonds.html" class="mobile-dropdown-link">
+                                GOI Bonds
+                            </a>
+                        </li>
+                        <li>
+                            <a href="tax-saving.html" class="mobile-dropdown-link">
+                                Tax Saving Schemes
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+                
+                <li class="mobile-nav-item">
+                    <a href="contact.html" class="mobile-nav-link">
+                        <i class="fas fa-phone"></i>
+                        Contact
+                    </a>
+                </li>
+            </ul>
+            
+            <div class="mobile-contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <span>+91 98411 11406</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>veeramani@futureasset.co.in</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+    <!-- Hero Section -->
+<section class="hero-section" aria-labelledby="hero-heading">
+    <div class="container">
+        <div class="hero-content">
+            <div class="hero-text">
+                <!-- Animated Badge -->
+               
+                
+                <!-- Main Headline -->
+                <h1 id="hero-heading" class="hero-title">
+                    Building <span class="highlight">Wealth</span> with 
+                    <span class="highlight">Trust</span> & 
+                    <span class="highlight">Expertise</span>
+                </h1>
+                
+                <!-- Subtext -->
+                <p class="hero-subtitle">
+                    Professional financial planning for long-term growth, security, 
+                    and generational wealth creation. Your trusted partner in 
+                    achieving financial freedom.
+                </p>
+                
+                <!-- CTA Buttons -->
+                <div class="hero-actions">
+                    <a href="contact.html" class="btn btn-primary">
+                        <i class="fas fa-calendar-check"></i>
+                        Book Free Consultation
+                    </a>
+                    <a href="#section-header" class="btn btn-outline">
+                        <i class="fas fa-chart-line"></i>
+                        Explore Services
+                    </a>
+                </div>
+                
+                <!-- Trust Indicators -->
+                <div class="trust-indicators">
+                   <div class="trust-item">
+    <i class="fas fa-user-shield"></i>
+    <span><span class="trust-counter">15</span>+ Years Experience</span>
+</div>
+                    <div class="trust-item">
+    <i class="fas fa-handshake"></i>
+    <span><span class="trust-counter">5000</span>+ Happy Clients</span>
+</div>
+                    <div class="trust-item">
+    <i class="fas fa-rupee-sign"></i>
+    <span>₹<span class="trust-counter">250</span>Cr+ Assets Managed</span>
+</div>
+                </div>
+            </div>
+            
+            <!-- Animated Financial Visual -->
+            <div class="hero-visual">
+                <div class="graph-container">
+                    <div class="graph-box">
+                        <!-- Graph Bars -->
+                        <div class="graph-bar bar-1">
+                            <div class="bar-fill" style="height: 30%;"></div>
+                            <div class="bar-value">+18%</div>
+                        </div>
+                        <div class="graph-bar bar-2">
+                            <div class="bar-fill" style="height: 45%;"></div>
+                            <div class="bar-value">+32%</div>
+                        </div>
+                        <div class="graph-bar bar-3">
+                            <div class="bar-fill" style="height: 60%;"></div>
+                            <div class="bar-value">+45%</div>
+                        </div>
+                        <div class="graph-bar bar-4">
+                            <div class="bar-fill" style="height: 75%;"></div>
+                            <div class="bar-value">+68%</div>
+                        </div>
+                        <div class="graph-bar bar-5">
+                            <div class="bar-fill" style="height: 90%;"></div>
+                            <div class="bar-value">+92%</div>
+                        </div>
+                        
+                        <!-- Graph Line -->
+                        <div class="graph-line"></div>
+                        
+                        <!-- Floating Icons -->
+                        <div class="floating-icon icon-1">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <div class="floating-icon icon-2">
+                            <i class="fas fa-piggy-bank"></i>
+                        </div>
+                        <div class="floating-icon icon-3">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <div class="floating-icon icon-4">
+                            <i class="fas fa-landmark"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Growth Label -->
+                <div class="growth-label">
+                    <span class="growth-text">Consistent Growth Over Time</span>
+                    <div class="growth-arrow">
+                        <i class="fas fa-arrow-trend-up"></i>
+                    </div>
+                </div>
+                
+                <!-- Client Testimonial -->
+                <!-- <div class="testimonial-badge">
+                    <div class="testimonial-content">
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"Professional guidance led to 68% portfolio growth in 5 years"</p>
+                        <div class="client-info">
+                            <strong>R. Sharma</strong>
+                            <span>Client since 2015</span>
+                        </div>
+                    </div>
+                </div> -->
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- Services Overview Section -->
+<section class="services-section" id="services">
+    <div class="container">
+       <div class="section-header" data-animate="true">
+    <h2>Our Financial Services</h2>
+    <p>Comprehensive solutions for wealth creation, protection, and growth</p>
+</div>
+        
+        <div class="services-grid">
+            <!-- Service Card 1 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-chart-pie"></i>
+                </div>
+                <div class="service-content">
+                    <h3>Mutual Funds</h3>
+                    <p>Professionally managed investment funds for diversified growth and wealth creation.</p>
+                   <a href="mutual-fund.html" class="service-link">
+    View Details <i class="fas fa-arrow-right"></i>
+</a>
+
+                </div>
+            </div>
+            
+
+
+            <!-- Service Card 2 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-piggy-bank"></i>
+                </div>
+                <div class="service-content">
+                    <h3>Fixed Deposits</h3>
+                    <p>Secure investment options with guaranteed returns and flexible tenure periods.</p>
+                    <a href="fixed-deposits.html" class="service-link">
+                        View Details <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Service Card 3 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <div class="service-content">
+                    <h3>Life Insurance</h3>
+                    <p>Comprehensive protection plans for your family's financial security and future.</p>
+                    <a href="life-insurance.html" class="service-link">
+                        View Details <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Service Card 4 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-car-crash"></i>
+                </div>
+                <div class="service-content">
+                    <h3>General Insurance</h3>
+                    <p>Protect your assets with comprehensive coverage for health, vehicle, and property.</p>
+                    <a href="general-insurance.html" class="service-link">
+                        View Details <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Service Card 5 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-landmark"></i>
+                </div>
+                <div class="service-content">
+                    <h3>GOI Bonds</h3>
+                    <p>Secure government-backed investment instruments with stable and guaranteed returns.</p>
+                    <a href="government-bonds.html" class="service-link">
+                        View Details <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Service Card 6 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-file-invoice-dollar"></i>
+                </div>
+                <div class="service-content">
+                    <h3>Tax Saving Schemes</h3>
+                    <p>Smart investment options to reduce tax liability while building long-term wealth.</p>
+                    <a href="tax-saving.html" class="service-link">
+                        View Details <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- Why Choose Us Section - FIXED TEXT VISIBILITY -->
+<section class="why-choose-section" id="why-choose">
+    <div class="container">
+        <div class="section-header">
+            <h2>Why Choose Future Asset?</h2>
+            <p>Your trusted partner for comprehensive financial solutions</p>
+        </div>
+        
+        <div class="benefits-container">
+            <!-- Benefit 1 -->
+            <div class="benefit-card">
+                <div class="benefit-icon">
+                    <i class="fas fa-user-shield"></i>
+                    <div class="icon-glow"></div>
+                </div>
+                <div class="benefit-content">
+                    <h3>Trust & Security</h3>
+                    <p>Trusted financial advisors with over 15 years of proven experience. Your financial security is our top priority.</p>
+                    <div class="benefit-extra">
+                       
+                        <span class="extra-point">100% Secure</span>
+                        <span class="extra-point">Regulated Compliance</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Benefit 2 -->
+            <div class="benefit-card">
+                <div class="benefit-icon">
+                    <i class="fas fa-bullseye"></i>
+                    <div class="icon-glow"></div>
+                </div>
+                <div class="benefit-content">
+                    <h3>Personalized Planning</h3>
+                    <p>Custom financial strategies tailored to your unique goals, risk appetite, and life stage requirements.</p>
+                    <div class="benefit-extra">
+                        <span class="extra-point">Goal-Based Approach</span>
+                        <span class="extra-point">Risk Profiling</span>
+                        <span class="extra-point">Custom Solutions</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Benefit 3 -->
+            <div class="benefit-card">
+                <div class="benefit-icon">
+                    <i class="fas fa-handshake"></i>
+                    <div class="icon-glow"></div>
+                </div>
+                <div class="benefit-content">
+                    <h3>Long-Term Partnership</h3>
+                    <p>We build lasting relationships, providing continuous support and guidance as your financial needs evolve.</p>
+                    <div class="benefit-extra">
+                        <span class="extra-point">Lifetime Support</span>
+                        <span class="extra-point">Regular Reviews</span>
+                        <span class="extra-point">Ongoing Guidance</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Benefit 4 -->
+            <div class="benefit-card">
+                <div class="benefit-icon">
+                    <i class="fas fa-chart-line"></i>
+                    <div class="icon-glow"></div>
+                </div>
+                <div class="benefit-content">
+                    <h3>Growth Focus</h3>
+                    <p>Strategically designed portfolios for sustainable long-term wealth creation with balanced risk management.</p>
+                    <div class="benefit-extra">
+                        <span class="extra-point">Wealth Creation</span>
+                        <span class="extra-point">Risk Management</span>
+                        <span class="extra-point">Market Insights</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Benefit 5 -->
+            <div class="benefit-card">
+                <div class="benefit-icon">
+                    <i class="fas fa-eye"></i>
+                    <div class="icon-glow"></div>
+                </div>
+                <div class="benefit-content">
+                    <h3>Transparent Process</h3>
+                    <p>Clear communication, no hidden charges, and complete transparency in all our financial recommendations.</p>
+                    <div class="benefit-extra">
+                        <span class="extra-point">Zero Hidden Fees</span>
+                        <span class="extra-point">Clear Reporting</span>
+                        <span class="extra-point">Full Disclosure</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Benefit 6 -->
+            <div class="benefit-card">
+                <div class="benefit-icon">
+                    <i class="fas fa-headset"></i>
+                    <div class="icon-glow"></div>
+                </div>
+                <div class="benefit-content">
+                    <h3>Dedicated Support</h3>
+                    <p>24/7 customer support with dedicated relationship managers for all your financial queries and needs.</p>
+                    <div class="benefit-extra">
+                        <span class="extra-point">24/7 Support</span>
+                        <span class="extra-point">Dedicated Manager</span>
+                        <span class="extra-point">Quick Response</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Trust Indicators -->
+        <div class="trust-indicators-wrapper">
+            <div class="trust-indicator">
+                <div class="indicator-icon">
+                    <i class="fas fa-award"></i>
+                </div>
+                <div class="indicator-content">
+                    <h4>Certified Excellence</h4>
+                    <p>AMFI Certified Mutual Fund Distributor</p>
+                </div>
+            </div>
+            
+            <div class="trust-indicator">
+                <div class="indicator-icon">
+                    <i class="fas fa-file-contract"></i>
+                </div>
+                <div class="indicator-content">
+                    <h4>Legal Compliance</h4>
+                    <p>Fully compliant with regulations</p>
+                </div>
+            </div>
+            
+            <div class="trust-indicator">
+                <div class="indicator-icon">
+                    <i class="fas fa-users"></i>
+                </div>
+                <div class="indicator-content">
+                    <h4>Client Trust</h4>
+                    <p>5000+ satisfied clients and counting</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- Call-to-Action Section - FIXED TEXT VISIBILITY -->
+<section class="cta-section" id="cta">
+    <div class="container">
+        <div class="cta-content">
+            <div class="cta-text">
+                <span class="cta-badge">
+                    <i class="fas fa-star"></i>
+                    Free Financial Consultation
+                </span>
+                
+                <h2 class="cta-title">Ready to Secure Your Financial Future?</h2>
+                
+                <p class="cta-description">
+                    Take the first step towards financial freedom. Schedule a free, no-obligation 
+                    consultation with our certified financial advisors today.
+                </p>
+                
+                <div class="cta-features">
+                    <div class="feature-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>No Commitment Required</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Personalized Strategy</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>100% Confidential</span>
+                    </div>
+                </div>
+                
+                <div class="cta-buttons">
+                    <a href="tel:+919841111406" class="cta-btn cta-btn-secondary">
+                        <i class="fas fa-phone-alt"></i>
+                        Call Now: +91 98411 11406
+                    </a>
+                    <a href="contact.html" class="cta-btn cta-btn-secondary">
+                        <i class="fas fa-calendar-check"></i>
+                        Book Online Consultation
+                    </a>
+                </div>
+                
+                <div class="cta-assurance">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>Your information is protected and confidential</span>
+                </div>
+            </div>
+            
+            <div class="cta-visual">
+                <div class="cta-card">
+                    <div class="card-header">
+                        <div class="advisor-profile">
+                            <div class="profile-icon">
+                                <i class="fas fa-user-tie"></i>
+                            </div>
+                            <div class="profile-info">
+                                <h4>Expert Advisor Available</h4>
+                                <p>Certified Financial Planner</p>
+                            </div>
+                        </div>
+                        <div class="availability-badge">
+                            <span class="dot"></span>
+                            <span>Available Now</span>
+                        </div>
+                    </div>
+                    
+                    <div class="card-content">
+                        <div class="contact-methods">
+                            <div class="method-item">
+                                <i class="fas fa-phone"></i>
+                                <div>
+                                    <h5>Phone Consultation</h5>
+                                    <p>Speak directly with our advisor</p>
+                                </div>
+                            </div>
+                            <div class="method-item">
+                                <i class="fas fa-video"></i>
+                                <div>
+                                    <h5>Video Meeting</h5>
+                                    <p>Face-to-face online consultation</p>
+                                </div>
+                            </div>
+                            <div class="method-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <h5>In-Person Meeting</h5>
+                                    <p>Visit our Chennai office</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="response-time">
+                            <i class="fas fa-clock"></i>
+                            <span>We respond within 24 hours</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- Footer Section -->
+<footer class="footer-section">
+    <div class="container">
+        <!-- Main Footer Content -->
+        <div class="footer-content">
+            <!-- Company Info -->
+            <div class="footer-col company-info">
+                <div class="footer-logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="logo-text">
+                        <h3>Future Asset</h3>
+                        <p>Financial Services</p>
+                    </div>
+                </div>
+                <p class="company-description">
+                    Your trusted partner for comprehensive financial planning, 
+                    wealth management, and long-term financial security.
+                </p>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <span class="contact-label">Address</span>
+                            <span class="contact-value">Shop No 17, John Desikar Street, Nanganallur, Chennai – 600061</span>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <span class="contact-label">Phone</span>
+                            <a href="tel:+919841111406" class="contact-value">+91 98411 11406</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <span class="contact-label">Email</span>
+                            <a href="mailto:veeramani@futureasset.co.in" class="contact-value">veeramani@futureasset.co.in</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Quick Links -->
+            <div class="footer-col quick-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                    <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                    <li><a href="index.html#services"><i class="fas fa-chevron-right"></i> Services</a></li>
+                    <li><a href="index.html#why-choose"><i class="fas fa-chevron-right"></i> Why Choose Us</a></li>
+                    <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                </ul>
+            </div>
+            
+            <!-- Services Links -->
+            <div class="footer-col services-links">
+                <h4>Our Services</h4>
+                <ul>
+                    <li><a href="mutual-fund.html"><i class="fas fa-chart-line"></i> Mutual Funds</a></li>
+                    <li><a href="fixed-deposits.html"><i class="fas fa-piggy-bank"></i> Fixed Deposits</a></li>
+                    <li><a href="life-insurance.html"><i class="fas fa-shield-alt"></i> Life Insurance</a></li>
+                    <li><a href="general-insurance.html"><i class="fas fa-car-crash"></i> General Insurance</a></li>
+                    <li><a href="government-bonds.html"><i class="fas fa-landmark"></i> GOI Bonds</a></li>
+                    <li><a href="tax-saving.html"><i class="fas fa-file-invoice-dollar"></i> Tax Saving Schemes</a></li>
+                </ul>
+            </div>
+            
+            <!-- Business Hours -->
+            <div class="footer-col business-hours">
+                <h4>Business Hours</h4>
+                <div class="hours-list">
+                    <div class="hour-item">
+                        <span class="day">Monday - Friday</span>
+                        <span class="time">9:30 AM - 6:30 PM</span>
+                    </div>
+                    <div class="hour-item">
+                        <span class="day">Saturday</span>
+                        <span class="time">10:00 AM - 4:00 PM</span>
+                    </div>
+                    <div class="hour-item">
+                        <span class="day">Sunday</span>
+                        <span class="time">By Appointment Only</span>
+                    </div>
+                </div>
+                <div class="certification-badges">
+                   
+                    <div class="badge">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>AMFI Certified</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Footer Divider -->
+        <div class="footer-divider"></div>
+        
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <div class="copyright">
+                <p>
+  &copy; <span id="currentYear"></span> Future Asset Financial Services.
+  All Rights Reserved. Developed by
+  <a href="https://amplepro.in" target="_blank" rel="noopener noreferrer">
+    <img 
+      src="image (6).png" 
+      alt="AmplePro Technologies" 
+      style="width:20px; height:20px; vertical-align:middle;"
+    >
+  </a>
+</p>
+
+            </div>
+            <div class="footer-legal">
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="terms.html">Terms of Service</a>
+                <a href="disclaimer.html">Disclaimer</a>
+            </div>
+            <div class="social-links">
+                <a href="#" class="social-link" aria-label="Facebook">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="#" class="social-link" aria-label="Twitter">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="#" class="social-link" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a href="#" class="social-link" aria-label="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://wa.me/919841111406" 
+   class="social-link" 
+   aria-label="WhatsApp" 
+   target="_blank" 
+   rel="noopener">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+            </div>
+        </div>
+    </div>
+    
+    <!-- Back to Top Button -->
+    <button class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+</footer>
+
+    <script src="navbar.js"></script>
+    <script src="service.js"></script>
+    <script>
+document.addEventListener('DOMContentLoaded', function() {
+    const observerOptions = {
+        threshold: 0.15 // Trigger when 15% of the element is visible
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('active');
+            }
+        });
+    }, observerOptions);
+
+    // Grab all elements you want to animate on scroll
+    const revealElements = document.querySelectorAll('.reveal-on-scroll');
+    revealElements.forEach(el => observer.observe(el));
+});
+</script>
+<script src="loader.js"></script>
+
+<!-- Just use this HTML and CSS - no JavaScript needed -->
+<div class="whatsapp-float">
+    <a href="https://wa.me/919841111406" target="_blank" rel="noopener noreferrer" class="whatsapp-link">
+        <div class="whatsapp-icon">
+            <i class="fab fa-whatsapp"></i>
+        </div>
+    </a>
+</div>
+</body>
+</html>

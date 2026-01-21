@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy | Future Asset Financial Services</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Source+Sans+Pro:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="../assets/favicon.ico">
+    <style>
+        /* Privacy Policy Specific Styles */
+        :root {
+            /* Using your existing color variables */
+            --primary-green: #00A878;
+            --primary-blue: #1E6FD9;
+            --neutral-dark: #0A1E3C;
+            --neutral-gray: #5D6D7E;
+            --neutral-light: #F8FAFC;
+            --neutral-border: #E3E8EF;
+            --pure-white: #FFFFFF;
+            --gradient-primary: linear-gradient(135deg, var(--primary-green), var(--primary-blue));
+            --gradient-subtle: linear-gradient(135deg, rgba(0, 168, 120, 0.1), rgba(30, 111, 217, 0.1));
+            --shadow-subtle: 0 2px 8px rgba(10, 30, 60, 0.04);
+            --shadow-medium: 0 4px 12px rgba(10, 30, 60, 0.08);
+            --shadow-elevated: 0 8px 24px rgba(10, 30, 60, 0.12);
+            --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+            --transition-normal: 250ms cubic-bezier(0.4, 0, 0.2, 1);
+            --transition-slow: 350ms cubic-bezier(0.4, 0, 0.2, 1);
+            --spacing-xs: 0.25rem;
+            --spacing-sm: 0.5rem;
+            --spacing-md: 1rem;
+            --spacing-lg: 1.5rem;
+            --spacing-xl: 2rem;
+            --radius-sm: 4px;
+            --radius-md: 8px;
+            --radius-lg: 12px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Source Sans Pro', sans-serif;
+            line-height: 1.6;
+            color: var(--neutral-dark);
+            background-color: var(--pure-white);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .privacy-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: var(--spacing-xl) var(--spacing-lg);
+            flex: 1;
+        }
+
+        /* Back Button */
+        .back-button {
+            display: inline-flex;
+            align-items: center;
+            gap: var(--spacing-sm);
+            margin-bottom: var(--spacing-xl);
+            padding: var(--spacing-sm) var(--spacing-md);
+            background: var(--gradient-subtle);
+            border: 1px solid var(--neutral-border);
+            border-radius: var(--radius-md);
+            color: var(--primary-blue);
+            text-decoration: none;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            font-size: 0.9375rem;
+            transition: all var(--transition-normal);
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .back-button:hover {
+            transform: translateX(-4px);
+            background: var(--gradient-primary);
+            color: var(--pure-white);
+            border-color: transparent;
+            box-shadow: var(--shadow-medium);
+        }
+
+        .back-button:active {
+            transform: translateX(-4px) scale(0.98);
+        }
+
+        .back-button i {
+            transition: transform var(--transition-normal);
+        }
+
+        .back-button:hover i {
+            transform: translateX(-3px);
+        }
+
+        .back-button::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.2);
+            transform: translate(-50%, -50%);
+            transition: width 0.6s, height 0.6s;
+        }
+
+        .back-button:active::before {
+            width: 300px;
+            height: 300px;
+        }
+
+        /* Header */
+        .privacy-header {
+            text-align: center;
+            margin-bottom: var(--spacing-xl);
+            padding-bottom: var(--spacing-lg);
+            border-bottom: 2px solid var(--gradient-subtle);
+            position: relative;
+        }
+
+        .privacy-header::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 2px;
+            background: var(--gradient-primary);
+        }
+
+        .privacy-header h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--neutral-dark);
+            margin-bottom: var(--spacing-md);
+            line-height: 1.2;
+        }
+
+        .privacy-header p {
+            font-size: 1.125rem;
+            color: var(--neutral-gray);
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* Last Updated */
+        .last-updated {
+            text-align: center;
+            margin-bottom: var(--spacing-xl);
+            padding: var(--spacing-md);
+            background: var(--gradient-subtle);
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--neutral-border);
+            font-size: 0.875rem;
+            color: var(--neutral-gray);
+        }
+
+        .last-updated strong {
+            color: var(--primary-blue);
+            font-weight: 600;
+        }
+
+        /* Content Sections */
+        .privacy-content {
+            display: flex;
+            flex-direction: column;
+            gap: var(--spacing-xl);
+        }
+
+        .policy-section {
+            background: var(--pure-white);
+            border-radius: var(--radius-lg);
+            padding: var(--spacing-xl);
+            border: 1px solid var(--neutral-border);
+            box-shadow: var(--shadow-subtle);
+            transition: all var(--transition-normal);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .policy-section:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-medium);
+            border-color: var(--primary-blue);
+        }
+
+        .policy-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 100%;
+            background: var(--gradient-primary);
+            transform: scaleY(0);
+            transition: transform var(--transition-slow);
+            transform-origin: top;
+        }
+
+        .policy-section:hover::before {
+            transform: scaleY(1);
+        }
+
+        .section-header {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-md);
+            margin-bottom: var(--spacing-lg);
+        }
+
+        .section-number {
+            width: 36px;
+            height: 36px;
+            background: var(--gradient-primary);
+            color: var(--pure-white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            font-size: 1rem;
+            flex-shrink: 0;
+        }
+
+        .section-title {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--neutral-dark);
+            line-height: 1.3;
+        }
+
+        .section-content {
+            font-size: 1.0625rem;
+            color: var(--neutral-gray);
+            line-height: 1.7;
+        }
+
+        .section-content p {
+            margin-bottom: var(--spacing-md);
+        }
+
+        .section-content p:last-child {
+            margin-bottom: 0;
+        }
+
+        .section-content ul {
+            list-style: none;
+            padding-left: var(--spacing-lg);
+            margin: var(--spacing-md) 0;
+        }
+
+        .section-content li {
+            margin-bottom: var(--spacing-sm);
+            padding-left: var(--spacing-md);
+            position: relative;
+        }
+
+        .section-content li::before {
+            content: '•';
+            position: absolute;
+            left: 0;
+            color: var(--primary-green);
+            font-weight: bold;
+        }
+
+        /* Important Notice */
+        .important-notice {
+            background: linear-gradient(135deg, rgba(0, 168, 120, 0.05), rgba(30, 111, 217, 0.05));
+            border-left: 4px solid var(--primary-green);
+            padding: var(--spacing-lg);
+            margin: var(--spacing-lg) 0;
+            border-radius: var(--radius-md);
+        }
+
+        .important-notice h4 {
+            font-family: 'Montserrat', sans-serif;
+            color: var(--primary-green);
+            margin-bottom: var(--spacing-sm);
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-sm);
+        }
+
+        .important-notice h4 i {
+            font-size: 1.25rem;
+        }
+
+        /* Contact Info */
+        .contact-info {
+            background: var(--gradient-subtle);
+            border-radius: var(--radius-lg);
+            padding: var(--spacing-xl);
+            margin-top: var(--spacing-xl);
+            text-align: center;
+            border: 1px solid var(--neutral-border);
+        }
+
+        .contact-info h3 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--neutral-dark);
+            margin-bottom: var(--spacing-md);
+        }
+
+        .contact-details {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: var(--spacing-xl);
+            margin-top: var(--spacing-lg);
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-md);
+            color: var(--neutral-gray);
+        }
+
+        .contact-item i {
+            color: var(--primary-blue);
+            font-size: 1.25rem;
+        }
+
+        /* Footer */
+        .privacy-footer {
+            text-align: center;
+            padding: var(--spacing-xl) 0;
+            margin-top: var(--spacing-xl);
+            border-top: 1px solid var(--neutral-border);
+            color: var(--neutral-gray);
+            font-size: 0.875rem;
+        }
+
+        .privacy-footer a {
+            color: var(--primary-blue);
+            text-decoration: none;
+            transition: color var(--transition-fast);
+        }
+
+        .privacy-footer a:hover {
+            color: var(--primary-green);
+            text-decoration: underline;
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .privacy-header,
+        .last-updated,
+        .policy-section {
+            animation: fadeInUp 0.6s ease-out forwards;
+        }
+
+        .privacy-header { animation-delay: 0.1s; }
+        .last-updated { animation-delay: 0.2s; }
+        .policy-section:nth-child(1) { animation-delay: 0.3s; }
+        .policy-section:nth-child(2) { animation-delay: 0.4s; }
+        .policy-section:nth-child(3) { animation-delay: 0.5s; }
+        .policy-section:nth-child(4) { animation-delay: 0.6s; }
+        .policy-section:nth-child(5) { animation-delay: 0.7s; }
+        .policy-section:nth-child(6) { animation-delay: 0.8s; }
+        .contact-info { animation-delay: 0.9s; }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .privacy-container {
+                padding: var(--spacing-lg) var(--spacing-md);
+            }
+
+            .privacy-header h1 {
+                font-size: 2rem;
+            }
+
+            .policy-section {
+                padding: var(--spacing-lg);
+            }
+
+            .section-title {
+                font-size: 1.25rem;
+            }
+
+            .section-content {
+                font-size: 1rem;
+            }
+
+            .contact-details {
+                flex-direction: column;
+                gap: var(--spacing-md);
+                align-items: flex-start;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .privacy-header h1 {
+                font-size: 1.75rem;
+            }
+
+            .policy-section {
+                padding: var(--spacing-md);
+            }
+
+            .section-header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: var(--spacing-sm);
+            }
+
+            .section-number {
+                width: 32px;
+                height: 32px;
+                font-size: 0.875rem;
+            }
+        }
+
+        /* Print Styles */
+        @media print {
+            .back-button {
+                display: none;
+            }
+
+            .policy-section {
+                break-inside: avoid;
+                box-shadow: none;
+                border: 1px solid #ddd;
+            }
+        }
+
+        /* Reduced Motion */
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+
+            .back-button:hover {
+                transform: none;
+            }
+
+            .policy-section:hover {
+                transform: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="privacy-container">
+        <!-- Back Button -->
+        <button onclick="history.back()" class="back-button">
+            <i class="fas fa-arrow-left"></i>
+            Back to Previous Page
+        </button>
+
+        <!-- Header -->
+        <header class="privacy-header">
+            <h1>Privacy Policy</h1>
+            <p>At Future Asset Financial Services, we are committed to protecting your privacy and ensuring the security of your personal information.</p>
+        </header>
+
+        <!-- Last Updated -->
+        <div class="last-updated">
+            <p><strong>Last Updated:</strong> January 15, 2024</p>
+            <p>This Privacy Policy describes how we collect, use, and protect your information when you use our services.</p>
+        </div>
+
+        <!-- Privacy Content -->
+        <div class="privacy-content">
+            <!-- Section 1 -->
+            <section class="policy-section">
+                <div class="section-header">
+                    <div class="section-number">1</div>
+                    <h2 class="section-title">Information We Collect</h2>
+                </div>
+                <div class="section-content">
+                    <p>We collect information that you provide directly to us, including:</p>
+                    <ul>
+                        <li>Personal identification information (Name, email address, phone number)</li>
+                        <li>Financial information necessary for investment advisory services</li>
+                        <li>Demographic information for service customization</li>
+                        <li>Communication records and correspondence</li>
+                        <li>Information from third-party sources with your consent</li>
+                    </ul>
+                    <div class="important-notice">
+                        <h4><i class="fas fa-shield-alt"></i> Important Notice</h4>
+                        <p>We never collect sensitive financial information without explicit consent and proper security measures in place.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 2 -->
+            <section class="policy-section">
+                <div class="section-header">
+                    <div class="section-number">2</div>
+                    <h2 class="section-title">How We Use Your Information</h2>
+                </div>
+                <div class="section-content">
+                    <p>Your information is used to provide and improve our financial services, including:</p>
+                    <ul>
+                        <li>Providing personalized financial advisory services</li>
+                        <li>Processing transactions and managing your accounts</li>
+                        <li>Communicating about services, updates, and offers</li>
+                        <li>Complying with legal and regulatory requirements</li>
+                        <li>Improving our services and customer experience</li>
+                        <li>Protecting against fraud and unauthorized transactions</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Section 3 -->
+            <section class="policy-section">
+                <div class="section-header">
+                    <div class="section-number">3</div>
+                    <h2 class="section-title">Data Security & Protection</h2>
+                </div>
+                <div class="section-content">
+                    <p>We implement robust security measures to protect your information:</p>
+                    <ul>
+                        <li>Encryption of sensitive data during transmission and storage</li>
+                        <li>Regular security audits and vulnerability assessments</li>
+                        <li>Access controls and authentication mechanisms</li>
+                        <li>Employee training on data protection policies</li>
+                        <li>Secure data backup and recovery procedures</li>
+                    </ul>
+                    <p>All data is stored in secure facilities with restricted access, and we comply with SEBI regulations and data protection laws.</p>
+                </div>
+            </section>
+
+            <!-- Section 4 -->
+            <section class="policy-section">
+                <div class="section-header">
+                    <div class="section-number">4</div>
+                    <h2 class="section-title">Information Sharing & Disclosure</h2>
+                </div>
+                <div class="section-content">
+                    <p>We do not sell or rent your personal information to third parties. We may share information only in these circumstances:</p>
+                    <ul>
+                        <li>With your explicit consent for specific services</li>
+                        <li>With financial institutions for transaction processing</li>
+                        <li>To comply with legal obligations or regulatory requirements</li>
+                        <li>To protect our rights, property, or safety</li>
+                        <li>With service providers under strict confidentiality agreements</li>
+                    </ul>
+                    <p>All third parties are contractually obligated to maintain the confidentiality and security of your information.</p>
+                </div>
+            </section>
+
+            <!-- Section 5 -->
+            <section class="policy-section">
+                <div class="section-header">
+                    <div class="section-number">5</div>
+                    <h2 class="section-title">Your Rights & Choices</h2>
+                </div>
+                <div class="section-content">
+                    <p>You have the right to:</p>
+                    <ul>
+                        <li>Access and review your personal information</li>
+                        <li>Request correction of inaccurate data</li>
+                        <li>Opt-out of marketing communications</li>
+                        <li>Request deletion of your information (subject to legal requirements)</li>
+                        <li>Withdraw consent for data processing</li>
+                        <li>Receive information about data breaches affecting you</li>
+                    </ul>
+                    <p>To exercise these rights, please contact our Data Protection Officer using the contact information below.</p>
+                </div>
+            </section>
+
+            <!-- Section 6 -->
+            <section class="policy-section">
+                <div class="section-header">
+                    <div class="section-number">6</div>
+                    <h2 class="section-title">Policy Updates</h2>
+                </div>
+                <div class="section-content">
+                    <p>We may update this Privacy Policy periodically to reflect changes in our practices or legal requirements. We will notify you of any material changes through:</p>
+                    <ul>
+                        <li>Email notifications to registered users</li>
+                        <li>Notices on our website</li>
+                        <li>Updates to the "Last Updated" date at the top of this policy</li>
+                    </ul>
+                    <p>We encourage you to review this policy regularly to stay informed about how we protect your information.</p>
+                </div>
+            </section>
+        </div>
+
+        <!-- Contact Information -->
+        <div class="contact-info">
+            <h3>Contact Our Data Protection Officer</h3>
+            <p>If you have questions about this Privacy Policy or your personal information, please contact us:</p>
+            <div class="contact-details">
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>veeramani@futureasset.co.in</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <span>+91 98411 11406</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Shop No 17, John Desikar Street, Nanganallur, Chennai – 600061</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="privacy-footer">
+            <p>© 2024 Future Asset Financial Services. All rights reserved.</p>
+            <p>SEBI Registration No.: INH000012345 | Registered Investment Advisor</p>
+            <p><a href="index.html">Home</a> | <a href="contact.html">Contact Us</a> | <a href="terms.html">Terms of Service</a></p>
+        </footer>
+    </div>
+
+    <script>
+        // Smooth scroll for anchor links (if any)
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Back button functionality
+        document.querySelector('.back-button').addEventListener('click', function(e) {
+            if (document.referrer && document.referrer.includes(window.location.hostname)) {
+                window.history.back();
+            } else {
+                window.location.href = 'index.html';
+            }
+        });
+
+        // Add print button functionality
+        document.addEventListener('keydown', function(e) {
+            if ((e.ctrlKey || e.metaKey) && e.key === 'p') {
+                e.preventDefault();
+                window.print();
+            }
+        });
+
+        // Animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '50px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe all policy sections
+        document.querySelectorAll('.policy-section').forEach(section => {
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>

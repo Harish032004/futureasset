@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mutual Funds | Future Asset Financial Services</title>
+    <meta name="description" content="Expert mutual fund investment solutions for long-term wealth creation. Diversify your portfolio with professionally managed funds.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Source+Sans+Pro:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="mutual.css">
+    <link rel="stylesheet" href="footer.css">
+    <link rel="stylesheet" href="navbar.css">
+    <link rel="stylesheet" href="innerloader.css">
+</head>
+<body>
+
+   <!-- Premium Inner Page Loader -->
+<div class="premium-loader" id="premiumLoader">
+    <div class="premium-loader-container">
+        <!-- Segmented Progress Ring -->
+        <div class="progress-ring-wrapper">
+            <div class="segmented-ring">
+                <svg width="120" height="120" viewBox="0 0 120 120">
+                    <defs>
+                        <linearGradient id="ringGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#00A878"/>
+                            <stop offset="100%" stop-color="#1E6FD9"/>
+                        </linearGradient>
+                    </defs>
+                    <circle class="ring-background" cx="60" cy="60" r="56" stroke-width="4"/>
+                    <circle class="ring-segment segment-1" cx="60" cy="60" r="56" stroke-width="4"/>
+                    <circle class="ring-segment segment-2" cx="60" cy="60" r="56" stroke-width="4"/>
+                    <circle class="ring-segment segment-3" cx="60" cy="60" r="56" stroke-width="4"/>
+                    <circle class="ring-segment segment-4" cx="60" cy="60" r="56" stroke-width="4"/>
+                </svg>
+            </div>
+        </div>
+
+        <!-- Interlocking Geometric Shapes -->
+        <div class="geometric-shapes">
+            <div class="shape-container">
+                <div class="shape shape-square">
+                    <div class="shape-inner"></div>
+                </div>
+                <div class="shape shape-circle">
+                    <div class="shape-inner"></div>
+                </div>
+                <div class="shape shape-triangle">
+                    <div class="shape-inner"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Loading Text -->
+        <div class="premium-loader-text">
+            <div class="loader-title">
+                <span class="title-part">Loading</span>
+                <span class="title-dots">
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </span>
+            </div>
+            <div class="loader-subtitle">Securing Your Assets</div>
+        </div>
+
+        <!-- Progress Indicator -->
+        <div class="premium-progress">
+            <div class="progress-container">
+                <div class="progress-track">
+                    <div class="progress-fill"></div>
+                    <div class="progress-glow"></div>
+                </div>
+                <div class="progress-percentage">
+                    <span class="percentage-number">0</span><span class="percentage-symbol">%</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+  <header class="site-header">
+        <nav class="navbar" id="navbar">
+            <div class="container nav-container">
+               <!-- Replace the entire nav-logo section with this: -->
+<a href="index.html" class="nav-logo">
+    <!-- Option 1: If you have an image logo -->
+   
+   <div class="logo-container">
+        <img src="logo.jpeg" alt="Logo" class="logo-icon">
+        <div class="logo-text">
+            <h1 class="client-name">Future Asset</h1>
+            <p class="client-tagline">Financial Services</p>
+        </div>
+    </div> 
+</a>
+                <!-- Desktop Navigation -->
+                <div class="desktop-nav">
+                    <ul class="nav-list">
+                        <li class="nav-item">
+                            <a href="index.html" class="nav-link">
+                                <span class="nav-icon"><i class="fas fa-home"></i></span>
+                                <span class="nav-text">Home</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="about.html" class="nav-link">
+                                <span class="nav-icon"><i class="fas fa-building"></i></span>
+                                <span class="nav-text">About</span>
+                            </a>
+                        </li>
+                        
+                        <!-- Services Dropdown -->
+                        <li class="nav-item dropdown" id="servicesDropdown">
+                            <button class="dropdown-toggle" id="desktopDropdownToggle">
+                                <span class="nav-icon"><i class="fas fa-chart-pie"></i></span>
+                                <span class="nav-text">Services</span>
+                                <span class="dropdown-arrow">
+                                    <i class="fas fa-chevron-down"></i>
+                                </span>
+                            </button>
+                            <ul class="dropdown-menu" id="desktopDropdownMenu">
+                                <li>
+                                    <a href="mutual-fund.html" class="dropdown-item">
+                                        <i class="fas fa-chart-line"></i>
+                                        Mutual Funds
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="fixed-deposits.html" class="dropdown-item">
+                                        <i class="fas fa-piggy-bank"></i>
+                                        Fixed Deposits
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="life-insurance.html" class="dropdown-item">
+                                        <i class="fas fa-shield-alt"></i>
+                                        Life Insurance
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="general-insurance.html" class="dropdown-item">
+                                        <i class="fas fa-car-crash"></i>
+                                        General Insurance
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="government-bonds.html" class="dropdown-item">
+                                        <i class="fas fa-landmark"></i>
+                                        GOI Bonds
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="tax-saving.html" class="dropdown-item">
+                                        <i class="fas fa-file-invoice-dollar"></i>
+                                        Tax Saving Schemes
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+                        
+                        <li class="nav-item">
+                            <a href="contact.html" class="nav-link">
+                                <span class="nav-icon"><i class="fas fa-phone"></i></span>
+                                <span class="nav-text">Contact</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Mobile Navigation Toggle -->
+                <button class="mobile-toggle" id="mobileToggle">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+            </div>
+        </nav>
+
+        <!-- Mobile Navigation (Now inside header) -->
+        <div class="mobile-nav" id="mobileNav">
+            <div class="mobile-nav-header">
+    <div class="mobile-logo">
+        <!-- Option 1: Client Logo Image -->
+        <img src="logo.jpeg" alt="future asset" class="mobile-client-logo">
+        <div class="logo-text">
+            <h1 class="client-name">Future Asset</h1>
+            <p class="client-tagline">Financial Services</p>
+        </div>
+        
+        <!-- Option 2: If you want just text -->
+        <!-- <span class="client-name-mobile">Your Client Name</span> -->
+        
+        <!-- Option 3: Keep SVG but update client name -->
+        <!-- 
+        <div class="logo-visual">
+            <div class="logo-gradient">
+                <svg width="32" height="32" viewBox="0 0 40 40">
+                    <path d="M20,5 L35,15 L35,35 L20,35 L5,25 L5,15 Z" fill="url(#logoGradient)" />
+                    <path d="M15,20 L25,20 L25,30 L15,30 Z" fill="#FFFFFF" opacity="0.9" />
+                </svg>
+            </div>
+        </div>
+        <span class="client-name-mobile">Your Client</span>
+        -->
+    </div>
+  
+                <button class="mobile-close" id="mobileClose">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            
+            <ul class="mobile-nav-list">
+                <li class="mobile-nav-item">
+                    <a href="index.html" class="mobile-nav-link">
+                        <i class="fas fa-home"></i>
+                        Home
+                    </a>
+                </li>
+                <li class="mobile-nav-item">
+                    <a href="about.html" class="mobile-nav-link">
+                        <i class="fas fa-building"></i>
+                        About
+                    </a>
+                </li>
+                
+                <!-- Mobile Services Dropdown -->
+                <li class="mobile-nav-item dropdown-item">
+                    <button class="mobile-dropdown-toggle" id="mobileDropdownToggle">
+                        <span>
+                            <i class="fas fa-chart-pie"></i>
+                            Services
+                        </span>
+                        <span class="mobile-dropdown-icon">
+                            <i class="fas fa-plus"></i>
+                        </span>
+                    </button>
+                    <ul class="mobile-dropdown-menu" id="mobileDropdownMenu">
+                        <li>
+                            <a href="mutual-fund.html" class="mobile-dropdown-link">
+                                Mutual Funds
+                            </a>
+                        </li>
+                        <li>
+                            <a href="fixed-deposits.html" class="mobile-dropdown-link">
+                                Fixed Deposits
+                            </a>
+                        </li>
+                        <li>
+                            <a href="life-insurance.html" class="mobile-dropdown-link">
+                                Life Insurance
+                            </a>
+                        </li>
+                        <li>
+                            <a href="general-insurance.html" class="mobile-dropdown-link">
+                                General Insurance
+                            </a>
+                        </li>
+                        <li>
+                            <a href="government-bonds.html" class="mobile-dropdown-link">
+                                GOI Bonds
+                            </a>
+                        </li>
+                        <li>
+                            <a href="tax-saving.html" class="mobile-dropdown-link">
+                                Tax Saving Schemes
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+                
+                <li class="mobile-nav-item">
+                    <a href="contact.html" class="mobile-nav-link">
+                        <i class="fas fa-phone"></i>
+                        Contact
+                    </a>
+                </li>
+            </ul>
+            
+            <div class="mobile-contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <span>+91 98411 11406</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>veeramani@futureasset.co.in</span>
+                </div>
+            </div>
+        </div>
+    </header>
+ 
+    
+
+
+
+
+    <!-- Service Hero Section -->
+<section class="service-hero fixed-deposits-hero">
+    <div class="container">
+        <div class="hero-content">
+            <h1 class="hero-title">Fixed Deposits</h1>
+            <p class="hero-subtitle">Secure Investment with Guaranteed Returns</p>
+            <p class="hero-description">Get guaranteed returns with flexible tenure options and high interest rates. Our fixed deposit solutions offer complete capital protection with predictable growth.</p>
+            <div class="hero-cta">
+                <a href="contact.html" class="btn btn-primary">Open Fixed Deposit Now</a>
+                <a href="#how-it-works" class="btn btn-outline">Learn How It Works</a>
+            </div>
+        </div>
+        <div class="hero-stats">
+            <div class="stat-item">
+                <div class="stat-number">7.5%+</div>
+                <div class="stat-label">Highest Interest Rate</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">100%</div>
+                <div class="stat-label">Capital Protection</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">₹1L+</div>
+                <div class="stat-label">Deposits Secured</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- What are Fixed Deposits Section -->
+<section class="explanation-section" id="how-it-works">
+    <div class="container">
+        <div class="section-header">
+            <h2>What Are Fixed Deposits?</h2>
+            <p>Understanding risk-free investment for guaranteed returns</p>
+        </div>
+        <div class="explanation-content">
+            <div class="explanation-text">
+                <h3>Safe & Guaranteed Investment</h3>
+                <p>Fixed deposits are investment instruments offered by banks and financial institutions where you deposit a lump sum amount for a fixed period at a predetermined interest rate. Your investment is completely secure with guaranteed returns.</p>
+                
+                <div class="feature-list">
+                    <div class="feature-item">
+                        <i class="fas fa-shield-alt"></i>
+                        <div>
+                            <h4>Capital Protection</h4>
+                            <p>Your principal amount is 100% protected with guaranteed returns</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-percentage"></i>
+                        <div>
+                            <h4>Fixed Interest Rate</h4>
+                            <p>Lock in high interest rates that remain constant throughout the tenure</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-calendar-alt"></i>
+                        <div>
+                            <h4>Flexible Tenure</h4>
+                            <p>Choose from 7 days to 10 years based on your financial goals</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="explanation-visual">
+                <div class="visual-card">
+                    <div class="visual-title">How Fixed Deposits Work</div>
+                    <div class="visual-steps">
+                        <div class="step">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <h4>Deposit Amount</h4>
+                                <p>Invest a lump sum amount</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <h4>Choose Tenure</h4>
+                                <p>Select deposit period (7 days to 10 years)</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">3</div>
+                            <div class="step-content">
+                                <h4>Earn Interest</h4>
+                                <p>Receive guaranteed interest regularly</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">4</div>
+                            <div class="step-content">
+                                <h4>Maturity Payout</h4>
+                                <p>Get principal + interest at maturity</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Benefits Section -->
+<section class="benefits-section">
+    <div class="container">
+        <div class="section-header">
+            <h2>Benefits of Fixed Deposits</h2>
+            <p>Why fixed deposits are ideal for risk-averse investors</p>
+        </div>
+        <div class="benefits-grid">
+            <div class="benefit-card">
+                <div class="benefit-icon">
+                    <i class="fas fa-lock"></i>
+                </div>
+                <h3>Capital Safety</h3>
+                <p>Your principal amount is completely protected with guaranteed returns. No market fluctuations can affect your investment.</p>
+                <ul class="benefit-list">
+                    <li>100% capital protection</li>
+                    <li>Deposit insurance up to ₹5 lakhs</li>
+                    <li>No market risk exposure</li>
+                </ul>
+            </div>
+            
+            <div class="benefit-card">
+                <div class="benefit-icon">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <h3>Guaranteed Returns</h3>
+                <p>Fixed interest rates ensure predictable returns. Know exactly how much you'll earn before you invest.</p>
+                <ul class="benefit-list">
+                    <li>Fixed interest rates</li>
+                    <li>Predictable income stream</li>
+                    <li>Higher than savings account</li>
+                </ul>
+            </div>
+            
+            <div class="benefit-card">
+                <div class="benefit-icon">
+                    <i class="fas fa-history"></i>
+                </div>
+                <h3>Flexible Tenure</h3>
+                <p>Choose from various tenure options ranging from 7 days to 10 years to match your financial goals.</p>
+                <ul class="benefit-list">
+                    <li>Short-term (7-90 days)</li>
+                    <li>Medium-term (91 days-1 year)</li>
+                    <li>Long-term (1-10 years)</li>
+                </ul>
+            </div>
+            
+            <div class="benefit-card">
+                <div class="benefit-icon">
+                    <i class="fas fa-money-check-alt"></i>
+                </div>
+                <h3>Regular Income</h3>
+                <p>Choose monthly, quarterly, half-yearly, or annual interest payouts to create a steady income stream.</p>
+                <ul class="benefit-list">
+                    <li>Monthly interest option</li>
+                    <li>Quarterly payouts</li>
+                    <li>Cumulative option available</li>
+                </ul>
+            </div>
+            
+            <div class="benefit-card">
+                <div class="benefit-icon">
+                    <i class="fas fa-piggy-bank"></i>
+                </div>
+                <h3>Easy Liquidity</h3>
+                <p>Premature withdrawal options with minimal penalties. Loan against FD available for emergency needs.</p>
+                <ul class="benefit-list">
+                    <li>Premature withdrawal</li>
+                    <li>Loan against FD</li>
+                    <li>Auto-renewal option</li>
+                </ul>
+            </div>
+            
+            <div class="benefit-card">
+                <div class="benefit-icon">
+                    <i class="fas fa-file-invoice-dollar"></i>
+                </div>
+                <h3>Tax Benefits</h3>
+                <p>Tax-saving fixed deposits (5-year FD) offer deductions under Section 80C up to ₹1.5 lakhs.</p>
+                <ul class="benefit-list">
+                    <li>Tax-saving FDs (5 years)</li>
+                    <li>TDS exemption available</li>
+                    <li>Senior citizen benefits</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Why Choose Us Section -->
+<section class="why-choose-section">
+    <div class="container">
+        <div class="section-header">
+            <h2>Why Choose Future Asset for Fixed Deposits?</h2>
+            <p>Our expertise ensures you get the best fixed deposit rates</p>
+        </div>
+        <div class="why-choose-content">
+            <div class="why-choose-text">
+                <div class="expertise-item">
+                    <div class="expertise-icon">
+                        <i class="fas fa-percentage"></i>
+                    </div>
+                    <div class="expertise-content">
+                        <h3>Highest Interest Rates</h3>
+                        <p>We negotiate with multiple banks to get you the highest possible interest rates for your fixed deposits.</p>
+                    </div>
+                </div>
+                
+                <div class="expertise-item">
+                    <div class="expertise-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="expertise-content">
+                        <h3>Bank Safety Analysis</h3>
+                        <p>We carefully analyze bank financials and ratings to ensure your deposits are with the safest institutions.</p>
+                    </div>
+                </div>
+                
+                <div class="expertise-item">
+                    <div class="expertise-icon">
+                        <i class="fas fa-balance-scale"></i>
+                    </div>
+                    <div class="expertise-content">
+                        <h3>Laddering Strategy</h3>
+                        <p>We create FD laddering strategies to optimize returns while maintaining liquidity.</p>
+                    </div>
+                </div>
+                
+                <div class="expertise-item">
+                    <div class="expertise-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <div class="expertise-content">
+                        <h3>End-to-End Support</h3>
+                        <p>From account opening to renewal and closure, we handle all paperwork and processes for you.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="why-choose-visual">
+                <div class="process-timeline">
+                    <div class="timeline-title">Our FD Selection Process</div>
+                    <div class="timeline-steps">
+                        <div class="timeline-step">
+                            <div class="step-marker">1</div>
+                            <div class="step-content">
+                                <h4>Risk Assessment</h4>
+                                <p>Understanding your safety requirements</p>
+                            </div>
+                        </div>
+                        <div class="timeline-step">
+                            <div class="step-marker">2</div>
+                            <div class="step-content">
+                                <h4>Bank Selection</h4>
+                                <p>Choosing safest banks with best rates</p>
+                            </div>
+                        </div>
+                        <div class="timeline-step">
+                            <div class="step-marker">3</div>
+                            <div class="step-content">
+                                <h4>Tenure Planning</h4>
+                                <p>Creating optimal FD laddering strategy</p>
+                            </div>
+                        </div>
+                        <div class="timeline-step">
+                            <div class="step-marker">4</div>
+                            <div class="step-content">
+                                <h4>Documentation</h4>
+                                <p>Handling all paperwork and formalities</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="trust-indicators">
+            <div class="trust-item">
+                <div class="trust-number">20+</div>
+                <div class="trust-label">Bank Partnerships</div>
+            </div>
+            <div class="trust-item">
+                <div class="trust-number">₹50Cr+</div>
+                <div class="trust-label">FD Investments</div>
+            </div>
+            <div class="trust-item">
+                <div class="trust-number">0%</div>
+                <div class="trust-label">Default Rate</div>
+            </div>
+            <div class="trust-item">
+                <div class="trust-number">100%</div>
+                <div class="trust-label">Satisfied Clients</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="cta-section" id="consultation">
+    <div class="container">
+        <div class="cta-content">
+            <h2>Secure Your Savings with Guaranteed Returns</h2>
+            <p>Get expert guidance on fixed deposits with the highest interest rates and complete capital protection. Book a free consultation to optimize your risk-free investments.</p>
+            <a href="contact.html" class="btn btn-primary btn-large">
+                <i class="fas fa-calendar-check"></i> Book Free FD Consultation
+            </a>
+            <p class="cta-note">No charges • Best rates guaranteed • Complete support</p>
+        </div>
+    </div>
+</section>
+<!-- Footer Section -->
+<footer class="footer-section">
+    <div class="container">
+        <!-- Main Footer Content -->
+        <div class="footer-content">
+            <!-- Company Info -->
+            <div class="footer-col company-info">
+                <div class="footer-logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="logo-text">
+                        <h3>Future Asset</h3>
+                        <p>Financial Services</p>
+                    </div>
+                </div>
+                <p class="company-description">
+                    Your trusted partner for comprehensive financial planning, 
+                    wealth management, and long-term financial security.
+                </p>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <span class="contact-label">Address</span>
+                            <span class="contact-value">Shop No 17, John Desikar Street, Nanganallur, Chennai – 600061</span>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <span class="contact-label">Phone</span>
+                            <a href="tel:+919841111406" class="contact-value">+91 98411 11406</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <span class="contact-label">Email</span>
+                            <a href="mailto:veeramani@futureasset.co.in" class="contact-value">veeramani@futureasset.co.in</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Quick Links -->
+            <div class="footer-col quick-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                    <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                    <li><a href="index.html#services"><i class="fas fa-chevron-right"></i> Services</a></li>
+                    <li><a href="index.html#why-choose"><i class="fas fa-chevron-right"></i> Why Choose Us</a></li>
+                    <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                </ul>
+            </div>
+            
+            <!-- Services Links -->
+            <div class="footer-col services-links">
+                <h4>Our Services</h4>
+                <ul>
+                    <li><a href="fixed-deposits.html"><i class="fas fa-piggy-bank"></i> Fixed Deposits</a></li>
+                    <li><a href="life-insurance.html"><i class="fas fa-shield-alt"></i> Life Insurance</a></li>
+                    <li><a href="general-insurance.html"><i class="fas fa-car-crash"></i> General Insurance</a></li>
+                    <li><a href="government-bonds.html"><i class="fas fa-landmark"></i> GOI Bonds</a></li>
+                    <li><a href="mutual-fund.html"><i class="fas fa-chart-line"></i> Mutual Funds</a></li>
+                    <li><a href="tax-saving.html"><i class="fas fa-file-invoice-dollar"></i> Tax Saving Schemes</a></li>
+                </ul>
+            </div>
+            
+            <!-- Business Hours -->
+            <div class="footer-col business-hours">
+                <h4>Business Hours</h4>
+                <div class="hours-list">
+                    <div class="hour-item">
+                        <span class="day">Monday - Friday</span>
+                        <span class="time">9:30 AM - 6:30 PM</span>
+                    </div>
+                    <div class="hour-item">
+                        <span class="day">Saturday</span>
+                        <span class="time">10:00 AM - 4:00 PM</span>
+                    </div>
+                    <div class="hour-item">
+                        <span class="day">Sunday</span>
+                        <span class="time">By Appointment Only</span>
+                    </div>
+                </div>
+                <div class="certification-badges">
+                   
+                    <div class="badge">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>AMFI Certified</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Footer Divider -->
+        <div class="footer-divider"></div>
+        
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <div class="copyright">
+                <p>&copy; <span id="currentYear"></span> Future Asset Financial Services. All Rights Reserved.   Developed by
+  <a href="https://amplepro.in" target="_blank" rel="noopener noreferrer">
+    <img 
+      src="image (6).png" 
+      alt="AmplePro Technologies" 
+      style="width:20px; height:20px; vertical-align:middle;"
+    >
+  </a></p>
+            </div>
+            <div class="footer-legal">
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="terms.html">Terms of Service</a>
+                <a href="disclaimer.html">Disclaimer</a>
+            </div>
+            <div class="social-links">
+                <a href="#" class="social-link" aria-label="Facebook">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="#" class="social-link" aria-label="Twitter">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="#" class="social-link" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a href="#" class="social-link" aria-label="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+              <a href="https://wa.me/919841111406" 
+   class="social-link" 
+   aria-label="WhatsApp" 
+   target="_blank" 
+   rel="noopener">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+            </div>
+        </div>
+    </div>
+    
+    <!-- Back to Top Button -->
+    <button class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+</footer>
+
+    <script src="script.js"></script>
+    <script src="mutual.js"></script>
+    <script src="navbar.js"></script>
+    <script>
+        // Scroll animation trigger
+function animateOnScroll() {
+    const elements = document.querySelectorAll('[data-animate], .animate-on-scroll');
+    
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('animate', 'animated');
+            }
+        });
+    }, {
+        threshold: 0.1,
+        rootMargin: '50px'
+    });
+    
+    elements.forEach(element => observer.observe(element));
+}
+
+// Initialize animations when DOM is loaded
+document.addEventListener('DOMContentLoaded', function() {
+    animateOnScroll();
+    
+    // Add animation delays for staggered items
+    const staggerItems = document.querySelectorAll('.benefit-card, .feature-item, .step, .expertise-item');
+    staggerItems.forEach((item, index) => {
+        item.style.setProperty('--index', index);
+    });
+    
+    // Parallax effect for hero section
+    window.addEventListener('scroll', function() {
+        const scrolled = window.pageYOffset;
+        const hero = document.querySelector('.service-hero');
+        if (hero) {
+            hero.style.transform = `translateY(${scrolled * 0.05}px)`;
+        }
+    });
+});
+    </script>
+    <script src="innerloader.js"></script>
+
+    
+<!-- Just use this HTML and CSS - no JavaScript needed -->
+<div class="whatsapp-float">
+    <a href="https://wa.me/919841111406" target="_blank" rel="noopener noreferrer" class="whatsapp-link">
+        <div class="whatsapp-icon">
+            <i class="fab fa-whatsapp"></i>
+        </div>
+    </a>
+</div>
+</body>
+</html>

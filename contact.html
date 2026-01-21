@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Future Asset Financial Services</title>
+    <meta name="description" content="Contact Future Asset Financial Services for expert financial advice and investment solutions. Schedule a free consultation today.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Source+Sans+Pro:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet" href="footer.css">
+    <link rel="stylesheet" href="navbar.css">
+    <link rel="stylesheet" href="innerloader.css">
+</head>
+<body>
+
+      <!-- Premium Inner Page Loader -->
+<div class="premium-loader" id="premiumLoader">
+    <div class="premium-loader-container">
+        <!-- Segmented Progress Ring -->
+        <div class="progress-ring-wrapper">
+            <div class="segmented-ring">
+                <svg width="120" height="120" viewBox="0 0 120 120">
+                    <defs>
+                        <linearGradient id="ringGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#00A878"/>
+                            <stop offset="100%" stop-color="#1E6FD9"/>
+                        </linearGradient>
+                    </defs>
+                    <circle class="ring-background" cx="60" cy="60" r="56" stroke-width="4"/>
+                    <circle class="ring-segment segment-1" cx="60" cy="60" r="56" stroke-width="4"/>
+                    <circle class="ring-segment segment-2" cx="60" cy="60" r="56" stroke-width="4"/>
+                    <circle class="ring-segment segment-3" cx="60" cy="60" r="56" stroke-width="4"/>
+                    <circle class="ring-segment segment-4" cx="60" cy="60" r="56" stroke-width="4"/>
+                </svg>
+            </div>
+        </div>
+
+        <!-- Interlocking Geometric Shapes -->
+        <div class="geometric-shapes">
+            <div class="shape-container">
+                <div class="shape shape-square">
+                    <div class="shape-inner"></div>
+                </div>
+                <div class="shape shape-circle">
+                    <div class="shape-inner"></div>
+                </div>
+                <div class="shape shape-triangle">
+                    <div class="shape-inner"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Loading Text -->
+        <div class="premium-loader-text">
+            <div class="loader-title">
+                <span class="title-part">Loading</span>
+                <span class="title-dots">
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </span>
+            </div>
+            <div class="loader-subtitle">Securing Your Assets</div>
+        </div>
+
+        <!-- Progress Indicator -->
+        <div class="premium-progress">
+            <div class="progress-container">
+                <div class="progress-track">
+                    <div class="progress-fill"></div>
+                    <div class="progress-glow"></div>
+                </div>
+                <div class="progress-percentage">
+                    <span class="percentage-number">0</span><span class="percentage-symbol">%</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+     <header class="site-header">
+        <nav class="navbar" id="navbar">
+            <div class="container nav-container">
+               <!-- Replace the entire nav-logo section with this: -->
+<a href="index.html" class="nav-logo">
+    <!-- Option 1: If you have an image logo -->
+   
+   <div class="logo-container">
+        <img src="logo.jpeg" alt="Logo" class="logo-icon">
+        <div class="logo-text">
+            <h1 class="client-name">Future Asset</h1>
+            <p class="client-tagline">Financial Services</p>
+        </div>
+    </div> 
+</a>
+                <!-- Desktop Navigation -->
+                <div class="desktop-nav">
+                    <ul class="nav-list">
+                        <li class="nav-item">
+                            <a href="index.html" class="nav-link">
+                                <span class="nav-icon"><i class="fas fa-home"></i></span>
+                                <span class="nav-text">Home</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="about.html" class="nav-link">
+                                <span class="nav-icon"><i class="fas fa-building"></i></span>
+                                <span class="nav-text">About</span>
+                            </a>
+                        </li>
+                        
+                        <!-- Services Dropdown -->
+                        <li class="nav-item dropdown" id="servicesDropdown">
+                            <button class="dropdown-toggle" id="desktopDropdownToggle">
+                                <span class="nav-icon"><i class="fas fa-chart-pie"></i></span>
+                                <span class="nav-text">Services</span>
+                                <span class="dropdown-arrow">
+                                    <i class="fas fa-chevron-down"></i>
+                                </span>
+                            </button>
+                            <ul class="dropdown-menu" id="desktopDropdownMenu">
+                                <li>
+                                    <a href="mutual-fund.html" class="dropdown-item">
+                                        <i class="fas fa-chart-line"></i>
+                                        Mutual Funds
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="fixed-deposits.html" class="dropdown-item">
+                                        <i class="fas fa-piggy-bank"></i>
+                                        Fixed Deposits
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="life-insurance.html" class="dropdown-item">
+                                        <i class="fas fa-shield-alt"></i>
+                                        Life Insurance
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="general-insurance.html" class="dropdown-item">
+                                        <i class="fas fa-car-crash"></i>
+                                        General Insurance
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="government-bonds.html" class="dropdown-item">
+                                        <i class="fas fa-landmark"></i>
+                                        GOI Bonds
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="tax-saving.html" class="dropdown-item">
+                                        <i class="fas fa-file-invoice-dollar"></i>
+                                        Tax Saving Schemes
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+                        
+                        <li class="nav-item">
+                            <a href="contact.html" class="nav-link">
+                                <span class="nav-icon"><i class="fas fa-phone"></i></span>
+                                <span class="nav-text">Contact</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Mobile Navigation Toggle -->
+                <button class="mobile-toggle" id="mobileToggle">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+            </div>
+        </nav>
+
+        <!-- Mobile Navigation (Now inside header) -->
+        <div class="mobile-nav" id="mobileNav">
+            <div class="mobile-nav-header">
+    <div class="mobile-logo">
+        <!-- Option 1: Client Logo Image -->
+        <img src="logo.jpeg" alt="future asset" class="mobile-client-logo">
+        <div class="logo-text">
+            <h1 class="client-name">Future Asset</h1>
+            <p class="client-tagline">Financial Services</p>
+        </div>
+        
+        <!-- Option 2: If you want just text -->
+        <!-- <span class="client-name-mobile">Your Client Name</span> -->
+        
+        <!-- Option 3: Keep SVG but update client name -->
+        <!-- 
+        <div class="logo-visual">
+            <div class="logo-gradient">
+                <svg width="32" height="32" viewBox="0 0 40 40">
+                    <path d="M20,5 L35,15 L35,35 L20,35 L5,25 L5,15 Z" fill="url(#logoGradient)" />
+                    <path d="M15,20 L25,20 L25,30 L15,30 Z" fill="#FFFFFF" opacity="0.9" />
+                </svg>
+            </div>
+        </div>
+        <span class="client-name-mobile">Your Client</span>
+        -->
+    </div>
+  
+                <button class="mobile-close" id="mobileClose">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            
+            <ul class="mobile-nav-list">
+                <li class="mobile-nav-item">
+                    <a href="index.html" class="mobile-nav-link">
+                        <i class="fas fa-home"></i>
+                        Home
+                    </a>
+                </li>
+                <li class="mobile-nav-item">
+                    <a href="about.html" class="mobile-nav-link">
+                        <i class="fas fa-building"></i>
+                        About
+                    </a>
+                </li>
+                
+                <!-- Mobile Services Dropdown -->
+                <li class="mobile-nav-item dropdown-item">
+                    <button class="mobile-dropdown-toggle" id="mobileDropdownToggle">
+                        <span>
+                            <i class="fas fa-chart-pie"></i>
+                            Services
+                        </span>
+                        <span class="mobile-dropdown-icon">
+                            <i class="fas fa-plus"></i>
+                        </span>
+                    </button>
+                    <ul class="mobile-dropdown-menu" id="mobileDropdownMenu">
+                        <li>
+                            <a href="mutual-fund.html" class="mobile-dropdown-link">
+                                Mutual Funds
+                            </a>
+                        </li>
+                        <li>
+                            <a href="fixed-deposits.html" class="mobile-dropdown-link">
+                                Fixed Deposits
+                            </a>
+                        </li>
+                        <li>
+                            <a href="life-insurance.html" class="mobile-dropdown-link">
+                                Life Insurance
+                            </a>
+                        </li>
+                        <li>
+                            <a href="general-insurance.html" class="mobile-dropdown-link">
+                                General Insurance
+                            </a>
+                        </li>
+                        <li>
+                            <a href="governments-bonds.html" class="mobile-dropdown-link">
+                                GOI Bonds
+                            </a>
+                        </li>
+                        <li>
+                            <a href="tax-saving.html" class="mobile-dropdown-link">
+                                Tax Saving Schemes
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+                
+                <li class="mobile-nav-item">
+                    <a href="contact.html" class="mobile-nav-link">
+                        <i class="fas fa-phone"></i>
+                        Contact
+                    </a>
+                </li>
+            </ul>
+            
+            <div class="mobile-contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <span>+91 98411 11406</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>veeramani@futureasset.co.in</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contact Hero -->
+    <section class="service-hero">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p>Get expert financial advice tailored to your goals. Schedule a free consultation today.</p>
+        </div>
+    </section>
+
+    <!-- Contact Content -->
+    <section class="service-content">
+        <div class="container">
+            <div class="content-grid">
+                <div class="service-details">
+                    <h2>Get in Touch</h2>
+                    <p>Our team of certified financial advisors is ready to help you create a personalized financial plan. Whether you're planning for retirement, education, or wealth creation, we have the expertise to guide you.</p>
+                    
+                   <div class="contact-form-container">
+    <h3>Schedule a Free Consultation</h3>
+    <form id="contactForm" class="contact-form">
+        <div class="form-row">
+            <div class="form-group">
+                <label for="name">Full Name *</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+        </div>
+        
+        <div class="form-row">
+            <div class="form-group">
+                <label for="phone">Phone Number *</label>
+                <input type="tel" id="phone" name="phone" required>
+            </div>
+            <div class="form-group">
+                <label for="service">Service Interested In</label>
+                <select id="service" name="service">
+                    <option value="">Select a Service</option>
+                    <option value="mutual-funds">Mutual Funds</option>
+                    <option value="fixed-deposits">Fixed Deposits</option>
+                    <option value="life-insurance">Life Insurance</option>
+                    <option value="general-insurance">General Insurance</option>
+                    <option value="government-bonds">Government Bonds</option>
+                    <option value="tax-saving">Tax Saving Schemes</option>
+                    <option value="comprehensive">Comprehensive Financial Planning</option>
+                </select>
+            </div>
+        </div>
+        
+        <div class="form-group">
+            <label for="message">Your Message or Questions</label>
+            <textarea id="message" name="message" placeholder="Tell us about your financial goals..."></textarea>
+        </div>
+        
+        <button type="submit" class="btn btn-primary">Submit Request via WhatsApp</button>
+        
+        <div class="form-notice">
+            <p><i class="fas fa-info-circle"></i> After clicking submit, you will be redirected to WhatsApp to send your inquiry.</p>
+        </div>
+    </form>
+</div> 
+                    <div class="faq-section">
+                        <h3>Frequently Asked Questions</h3>
+                        <div class="faq-item">
+                            <h4>What is your consultation fee?</h4>
+                            <p>Our initial consultation is completely free. We believe in understanding your needs first before proposing any services.</p>
+                        </div>
+                        <div class="faq-item">
+                            <h4>How soon will you respond to my inquiry?</h4>
+                            <p>We typically respond within 24 hours during business days. For urgent matters, you can call us directly at +91 98411 11406.</p>
+                        </div>
+                        <div class="faq-item">
+                            <h4>Do you offer remote consultations?</h4>
+                            <p>Yes, we offer consultations via phone, video call, or in-person at our Chennai office, whichever is convenient for you.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="service-sidebar">
+                    <div class="sidebar-box">
+                        <h3>Contact Information</h3>
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <h4>Office Address</h4>
+                                    <p>Shop No 17, John Desikar Street,<br>Nanganallur, Chennai – 600061</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-phone"></i>
+                                <div>
+                                    <h4>Phone Number</h4>
+                                    <p>+91 98411 11406</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-envelope"></i>
+                                <div>
+                                    <h4>Email Address</h4>
+                                    <p>veeramani@futureasset.co.in</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-clock"></i>
+                                <div>
+                                    <h4>Business Hours</h4>
+                                    <p>Monday - Saturday: 9:30 AM - 6:30 PM<br>Sunday: By Appointment Only</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="sidebar-box">
+                        <h3>Map Location</h3>
+                        <div class="map-placeholder">
+                            <p><i class="fas fa-map-marked-alt"></i> Nanganallur, Chennai</p>
+                            <p class="small-text">Our office is located in the heart of Nanganallur, easily accessible from all parts of Chennai.</p>
+                            <a href="https://maps.google.com/?q=Shop+No+17,+John+Desikar+Street,+Nanganallur,+Chennai+600061" target="_blank" class="btn btn-outline" style="width: 100%; text-align: center; margin-top: 15px;">
+                                <i class="fas fa-directions"></i> Get Directions
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="sidebar-box">
+                        <h3>Why Consult With Us?</h3>
+                        <ul>
+                            <li>15+ Years Experience</li>
+                           
+                            <li>Personalized Financial Plans</li>
+                            <li>Transparent Fee Structure</li>
+                            <li>Regular Portfolio Reviews</li>
+                            <li>5000+ Satisfied Clients</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+<!-- Footer Section -->
+<footer class="footer-section">
+    <div class="container">
+        <!-- Main Footer Content -->
+        <div class="footer-content">
+            <!-- Company Info -->
+            <div class="footer-col company-info">
+                <div class="footer-logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="logo-text">
+                        <h3>Future Asset</h3>
+                        <p>Financial Services</p>
+                    </div>
+                </div>
+                <p class="company-description">
+                    Your trusted partner for comprehensive financial planning, 
+                    wealth management, and long-term financial security.
+                </p>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <span class="contact-label">Address</span>
+                            <span class="contact-value">Shop No 17, John Desikar Street, Nanganallur, Chennai – 600061</span>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <span class="contact-label">Phone</span>
+                            <a href="tel:+919841111406" class="contact-value">+91 98411 11406</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <span class="contact-label">Email</span>
+                            <a href="mailto:veeramani@futureasset.co.in" class="contact-value">veeramani@futureasset.co.in</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Quick Links -->
+            <div class="footer-col quick-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                    <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                    <li><a href="index.html#services"><i class="fas fa-chevron-right"></i> Services</a></li>
+                    <li><a href="index.html#why-choose"><i class="fas fa-chevron-right"></i> Why Choose Us</a></li>
+                    <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                </ul>
+            </div>
+            
+            <!-- Services Links -->
+            <div class="footer-col services-links">
+                <h4>Our Services</h4>
+                <ul>
+                    <li><a href="mutual-fund.html"><i class="fas fa-chart-line"></i> Mutual Funds</a></li>
+                    <li><a href="fixed-deposits.html"><i class="fas fa-piggy-bank"></i> Fixed Deposits</a></li>
+                    <li><a href="life-insurance.html"><i class="fas fa-shield-alt"></i> Life Insurance</a></li>
+                    <li><a href="general-insurance.html"><i class="fas fa-car-crash"></i> General Insurance</a></li>
+                    <li><a href="government-bonds.html"><i class="fas fa-landmark"></i> GOI Bonds</a></li>
+                    <li><a href="tax-saving.html"><i class="fas fa-file-invoice-dollar"></i> Tax Saving Schemes</a></li>
+                </ul>
+            </div>
+            
+            <!-- Business Hours -->
+            <div class="footer-col business-hours">
+                <h4>Business Hours</h4>
+                <div class="hours-list">
+                    <div class="hour-item">
+                        <span class="day">Monday - Friday</span>
+                        <span class="time">9:30 AM - 6:30 PM</span>
+                    </div>
+                    <div class="hour-item">
+                        <span class="day">Saturday</span>
+                        <span class="time">10:00 AM - 4:00 PM</span>
+                    </div>
+                    <div class="hour-item">
+                        <span class="day">Sunday</span>
+                        <span class="time">By Appointment Only</span>
+                    </div>
+                </div>
+                <div class="certification-badges">
+                   
+                    <div class="badge">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>AMFI Certified</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Footer Divider -->
+        <div class="footer-divider"></div>
+        
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <div class="copyright">
+                <p>&copy; <span id="currentYear"></span> Future Asset Financial Services. All Rights Reserved.   Developed by
+  <a href="https://amplepro.in" target="_blank" rel="noopener noreferrer">
+    <img 
+      src="image (6).png" 
+      alt="AmplePro Technologies" 
+      style="width:20px; height:20px; vertical-align:middle;"
+    >
+  </a></p>
+            </div>
+            <div class="footer-legal">
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="terms.html">Terms of Service</a>
+                <a href="disclaimer.html">Disclaimer</a>
+            </div>
+            <div class="social-links">
+                <a href="#" class="social-link" aria-label="Facebook">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="#" class="social-link" aria-label="Twitter">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="#" class="social-link" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a href="#" class="social-link" aria-label="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://wa.me/919841111406" 
+   class="social-link" 
+   aria-label="WhatsApp" 
+   target="_blank" 
+   rel="noopener">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+            </div>
+        </div>
+    </div>
+    
+    <!-- Back to Top Button -->
+    <button class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+</footer>
+
+    <script src="script.js"></script>
+    <script src="navbar.js"></script>
+    <script>
+        // WhatsApp Contact Form Submission
+document.addEventListener('DOMContentLoaded', function() {
+    const contactForm = document.getElementById('contactForm');
+    
+    if (contactForm) {
+        contactForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form values
+            const name = document.getElementById('name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const phone = document.getElementById('phone').value.trim();
+            const service = document.getElementById('service').value;
+            const message = document.getElementById('message').value.trim();
+            
+            // Basic validation
+            if (!name || !email || !phone) {
+                alert('Please fill in all required fields (Name, Email, Phone)');
+                return;
+            }
+            
+            // Phone number validation (basic)
+            const phoneRegex = /^[0-9]{10}$/;
+            if (!phoneRegex.test(phone.replace(/\D/g, ''))) {
+                alert('Please enter a valid 10-digit phone number');
+                return;
+            }
+            
+            // Email validation
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailRegex.test(email)) {
+                alert('Please enter a valid email address');
+                return;
+            }
+            
+            // WhatsApp phone number (your business number)
+            const whatsappNumber = '919841111406'; // +91 98411 11406
+            
+            // Format the message for WhatsApp
+            const serviceText = service ? service.replace('-', ' ') : 'Not specified';
+            const formattedMessage = `
+*New Consultation Request - Future Asset Financial Services*
+
+*Name:* ${name}
+*Email:* ${email}
+*Phone:* ${phone}
+*Service Interested In:* ${serviceText}
+*Message:* ${message || 'No additional message provided'}
+
+*Requested at:* ${new Date().toLocaleString()}
+            `.trim();
+            
+            // Encode the message for URL
+            const encodedMessage = encodeURIComponent(formattedMessage);
+            
+            // Create WhatsApp URL
+            const whatsappURL = `https://wa.me/${whatsappNumber}?text=${encodedMessage}`;
+            
+            // Show confirmation
+            const confirmation = confirm(`You will be redirected to WhatsApp to send your inquiry to +91 98411 11406. Click OK to continue.`);
+            
+            if (confirmation) {
+                // Open WhatsApp in a new tab
+                window.open(whatsappURL, '_blank');
+                
+                // Optional: Reset form after submission
+                // contactForm.reset();
+                
+                // Optional: Show success message
+                alert('Redirecting to WhatsApp... You can send the pre-filled message to contact us.');
+            }
+        });
+    }
+    
+    // Add phone number formatting
+    const phoneInput = document.getElementById('phone');
+    if (phoneInput) {
+        phoneInput.addEventListener('input', function(e) {
+            let value = e.target.value.replace(/\D/g, '');
+            if (value.length > 10) value = value.substring(0, 10);
+            
+            // Format as Indian phone number
+            if (value.length > 3) {
+                value = value.substring(0, 5) + ' ' + value.substring(5);
+            }
+            if (value.length > 7) {
+                value = value.substring(0, 8) + ' ' + value.substring(8);
+            }
+            
+            e.target.value = value;
+        });
+    }
+});
+    </script>
+    <script src="innerloader.js"></script>
+
+      
+<!-- Just use this HTML and CSS - no JavaScript needed -->
+<div class="whatsapp-float">
+    <a href="https://wa.me/919841111406" target="_blank" rel="noopener noreferrer" class="whatsapp-link">
+        <div class="whatsapp-icon">
+            <i class="fab fa-whatsapp"></i>
+        </div>
+    </a>
+</div>
+</body>
+</html>

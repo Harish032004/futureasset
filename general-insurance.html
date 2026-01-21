@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>General Insurance | Future Asset Financial Services</title>
+    <meta name="description" content="Expert mutual fund investment solutions for long-term wealth creation. Diversify your portfolio with professionally managed funds.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Source+Sans+Pro:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="mutual.css">
+    <link rel="stylesheet" href="footer.css">
+    <link rel="stylesheet" href="navbar.css">
+    <link rel="stylesheet" href="innerloader.css">
+</head>
+<body>
+
+    <!-- Premium Inner Page Loader -->
+<div class="premium-loader" id="premiumLoader">
+    <div class="premium-loader-container">
+        <!-- Segmented Progress Ring -->
+        <div class="progress-ring-wrapper">
+            <div class="segmented-ring">
+                <svg width="120" height="120" viewBox="0 0 120 120">
+                    <defs>
+                        <linearGradient id="ringGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#00A878"/>
+                            <stop offset="100%" stop-color="#1E6FD9"/>
+                        </linearGradient>
+                    </defs>
+                    <circle class="ring-background" cx="60" cy="60" r="56" stroke-width="4"/>
+                    <circle class="ring-segment segment-1" cx="60" cy="60" r="56" stroke-width="4"/>
+                    <circle class="ring-segment segment-2" cx="60" cy="60" r="56" stroke-width="4"/>
+                    <circle class="ring-segment segment-3" cx="60" cy="60" r="56" stroke-width="4"/>
+                    <circle class="ring-segment segment-4" cx="60" cy="60" r="56" stroke-width="4"/>
+                </svg>
+            </div>
+        </div>
+
+        <!-- Interlocking Geometric Shapes -->
+        <div class="geometric-shapes">
+            <div class="shape-container">
+                <div class="shape shape-square">
+                    <div class="shape-inner"></div>
+                </div>
+                <div class="shape shape-circle">
+                    <div class="shape-inner"></div>
+                </div>
+                <div class="shape shape-triangle">
+                    <div class="shape-inner"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Loading Text -->
+        <div class="premium-loader-text">
+            <div class="loader-title">
+                <span class="title-part">Loading</span>
+                <span class="title-dots">
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </span>
+            </div>
+            <div class="loader-subtitle">Securing Your Assets</div>
+        </div>
+
+        <!-- Progress Indicator -->
+        <div class="premium-progress">
+            <div class="progress-container">
+                <div class="progress-track">
+                    <div class="progress-fill"></div>
+                    <div class="progress-glow"></div>
+                </div>
+                <div class="progress-percentage">
+                    <span class="percentage-number">0</span><span class="percentage-symbol">%</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+  <header class="site-header">
+        <nav class="navbar" id="navbar">
+            <div class="container nav-container">
+               <!-- Replace the entire nav-logo section with this: -->
+<a href="index.html" class="nav-logo">
+    <!-- Option 1: If you have an image logo -->
+   
+   <div class="logo-container">
+        <img src="logo.jpeg" alt="Logo" class="logo-icon">
+        <div class="logo-text">
+            <h1 class="client-name">Future Asset</h1>
+            <p class="client-tagline">Financial Services</p>
+        </div>
+    </div> 
+</a>
+                <!-- Desktop Navigation -->
+                <div class="desktop-nav">
+                    <ul class="nav-list">
+                        <li class="nav-item">
+                            <a href="index.html" class="nav-link">
+                                <span class="nav-icon"><i class="fas fa-home"></i></span>
+                                <span class="nav-text">Home</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="about.html" class="nav-link">
+                                <span class="nav-icon"><i class="fas fa-building"></i></span>
+                                <span class="nav-text">About</span>
+                            </a>
+                        </li>
+                        
+                        <!-- Services Dropdown -->
+                        <li class="nav-item dropdown" id="servicesDropdown">
+                            <button class="dropdown-toggle" id="desktopDropdownToggle">
+                                <span class="nav-icon"><i class="fas fa-chart-pie"></i></span>
+                                <span class="nav-text">Services</span>
+                                <span class="dropdown-arrow">
+                                    <i class="fas fa-chevron-down"></i>
+                                </span>
+                            </button>
+                            <ul class="dropdown-menu" id="desktopDropdownMenu">
+                                <li>
+                                    <a href="mutual-fund.html" class="dropdown-item">
+                                        <i class="fas fa-chart-line"></i>
+                                        Mutual Funds
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="fixed-deposits.html" class="dropdown-item">
+                                        <i class="fas fa-piggy-bank"></i>
+                                        Fixed Deposits
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="life-insurance.html" class="dropdown-item">
+                                        <i class="fas fa-shield-alt"></i>
+                                        Life Insurance
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="general-insurance.html" class="dropdown-item">
+                                        <i class="fas fa-car-crash"></i>
+                                        General Insurance
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="government-bonds.html" class="dropdown-item">
+                                        <i class="fas fa-landmark"></i>
+                                        GOI Bonds
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="tax-saving.html" class="dropdown-item">
+                                        <i class="fas fa-file-invoice-dollar"></i>
+                                        Tax Saving Schemes
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+                        
+                        <li class="nav-item">
+                            <a href="contact.html" class="nav-link">
+                                <span class="nav-icon"><i class="fas fa-phone"></i></span>
+                                <span class="nav-text">Contact</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Mobile Navigation Toggle -->
+                <button class="mobile-toggle" id="mobileToggle">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+            </div>
+        </nav>
+
+        <!-- Mobile Navigation (Now inside header) -->
+        <div class="mobile-nav" id="mobileNav">
+            <div class="mobile-nav-header">
+    <div class="mobile-logo">
+        <!-- Option 1: Client Logo Image -->
+        <img src="logo.jpeg" alt="future asset" class="mobile-client-logo">
+        <div class="logo-text">
+            <h1 class="client-name">Future Asset</h1>
+            <p class="client-tagline">Financial Services</p>
+        </div>
+        
+        <!-- Option 2: If you want just text -->
+        <!-- <span class="client-name-mobile">Your Client Name</span> -->
+        
+        <!-- Option 3: Keep SVG but update client name -->
+        <!-- 
+        <div class="logo-visual">
+            <div class="logo-gradient">
+                <svg width="32" height="32" viewBox="0 0 40 40">
+                    <path d="M20,5 L35,15 L35,35 L20,35 L5,25 L5,15 Z" fill="url(#logoGradient)" />
+                    <path d="M15,20 L25,20 L25,30 L15,30 Z" fill="#FFFFFF" opacity="0.9" />
+                </svg>
+            </div>
+        </div>
+        <span class="client-name-mobile">Your Client</span>
+        -->
+    </div>
+  
+                <button class="mobile-close" id="mobileClose">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            
+            <ul class="mobile-nav-list">
+                <li class="mobile-nav-item">
+                    <a href="index.html" class="mobile-nav-link">
+                        <i class="fas fa-home"></i>
+                        Home
+                    </a>
+                </li>
+                <li class="mobile-nav-item">
+                    <a href="about.html" class="mobile-nav-link">
+                        <i class="fas fa-building"></i>
+                        About
+                    </a>
+                </li>
+                
+                <!-- Mobile Services Dropdown -->
+                <li class="mobile-nav-item dropdown-item">
+                    <button class="mobile-dropdown-toggle" id="mobileDropdownToggle">
+                        <span>
+                            <i class="fas fa-chart-pie"></i>
+                            Services
+                        </span>
+                        <span class="mobile-dropdown-icon">
+                            <i class="fas fa-plus"></i>
+                        </span>
+                    </button>
+                    <ul class="mobile-dropdown-menu" id="mobileDropdownMenu">
+                        <li>
+                            <a href="mutual-fund.html" class="mobile-dropdown-link">
+                                Mutual Funds
+                            </a>
+                        </li>
+                        <li>
+                            <a href="fixed-deposits.html" class="mobile-dropdown-link">
+                                Fixed Deposits
+                            </a>
+                        </li>
+                        <li>
+                            <a href="life-insurance.html" class="mobile-dropdown-link">
+                                Life Insurance
+                            </a>
+                        </li>
+                        <li>
+                            <a href="general-insurance.html" class="mobile-dropdown-link">
+                                General Insurance
+                            </a>
+                        </li>
+                        <li>
+                            <a href="government-bonds.html" class="mobile-dropdown-link">
+                                GOI Bonds
+                            </a>
+                        </li>
+                        <li>
+                            <a href="tax-saving.html" class="mobile-dropdown-link">
+                                Tax Saving Schemes
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+                
+                <li class="mobile-nav-item">
+                    <a href="contact.html" class="mobile-nav-link">
+                        <i class="fas fa-phone"></i>
+                        Contact
+                    </a>
+                </li>
+            </ul>
+            
+            <div class="mobile-contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <span>+91 98411 11406</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>veeramani@futureasset.co.in</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+<!-- Service Hero Section -->
+<section class="service-hero general-insurance-hero">
+    <div class="container">
+        <div class="hero-content">
+            <h1 class="hero-title">General Insurance</h1>
+            <p class="hero-subtitle">Protect Everything You Value</p>
+            <p class="hero-description">Comprehensive insurance solutions for your health, vehicle, home, and travel. Get 360° protection against life's uncertainties with customized coverage plans.</p>
+            <div class="hero-cta">
+                <a href="contact.html" class="btn btn-primary">Get Insurance Now</a>
+                <a href="#how-it-works" class="btn btn-outline">Explore Coverage Options</a>
+            </div>
+        </div>
+        <div class="hero-stats">
+            <div class="stat-item">
+                <div class="stat-number">25+</div>
+                <div class="stat-label">Insurance Partners</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">₹10Cr+</div>
+                <div class="stat-label">Claims Settled</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">10K+</div>
+                <div class="stat-label">Assets Protected</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- What is General Insurance Section -->
+<section class="explanation-section" id="how-it-works">
+    <div class="container">
+        <div class="section-header">
+            <h2>What is General Insurance?</h2>
+            <p>Comprehensive protection for your assets and health</p>
+        </div>
+        <div class="explanation-content">
+            <div class="explanation-text">
+                <h3>Asset & Health Protection</h3>
+                <p>General insurance provides financial protection against losses from specific events like accidents, natural disasters, theft, or health emergencies. It covers everything except life, offering peace of mind for your valuable assets.</p>
+                
+                <div class="feature-list">
+                    <div class="feature-item">
+                        <i class="fas fa-car-crash"></i>
+                        <div>
+                            <h4>Motor Insurance</h4>
+                            <p>Comprehensive and third-party coverage for cars, bikes, and commercial vehicles</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-home-heart"></i>
+                        <div>
+                            <h4>Home Insurance</h4>
+                            <p>Protection for your home structure, contents, and personal belongings</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-heartbeat"></i>
+                        <div>
+                            <h4>Health Insurance</h4>
+                            <p>Coverage for medical expenses, hospitalization, and critical illnesses</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="explanation-visual">
+                <div class="visual-card">
+                    <div class="visual-title">How General Insurance Works</div>
+                    <div class="visual-steps">
+                        <div class="step">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <h4>Risk Assessment</h4>
+                                <p>Evaluate assets and identify potential risks</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <h4>Policy Selection</h4>
+                                <p>Choose appropriate coverage and sum insured</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">3</div>
+                            <div class="step-content">
+                                <h4>Premium Payment</h4>
+                                <p>Pay premium for chosen coverage period</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">4</div>
+                            <div class="step-content">
+                                <h4>Claims Settlement</h4>
+                                <p>Receive compensation for covered losses</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Benefits Section -->
+<section class="benefits-section">
+    <div class="container">
+        <div class="section-header">
+            <h2>Benefits of General Insurance</h2>
+            <p>Protect your assets and secure your financial future</p>
+        </div>
+        <div class="benefits-grid">
+            <div class="benefit-card">
+                <div class="benefit-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <h3>Financial Security</h3>
+                <p>Safeguard your savings from unexpected expenses due to accidents, illnesses, or natural calamities. Avoid dipping into emergency funds.</p>
+                <ul class="benefit-list">
+                    <li>Asset replacement cost coverage</li>
+                    <li>Medical expense protection</li>
+                    <li>Liability coverage</li>
+                </ul>
+            </div>
+            
+            <div class="benefit-card">
+                <div class="benefit-icon">
+                    <i class="fas fa-tags"></i>
+                </div>
+                <h3>Legal Compliance</h3>
+                <p>Meet mandatory insurance requirements like motor insurance (as per Motor Vehicles Act) and avoid legal penalties and fines.</p>
+                <ul class="benefit-list">
+                    <li>Third-party motor insurance</li>
+                    <li>Professional indemnity</li>
+                    <li>Public liability coverage</li>
+                </ul>
+            </div>
+            
+            <div class="benefit-card">
+                <div class="benefit-icon">
+                    <i class="fas fa-hand-holding-medical"></i>
+                </div>
+                <h3>Health Protection</h3>
+                <p>Access quality healthcare without financial stress. Cover hospitalization, surgeries, and critical illnesses with comprehensive health plans.</p>
+                <ul class="benefit-list">
+                    <li>Cashless hospitalization</li>
+                    <li>Pre and post hospitalization</li>
+                    <li>Day care procedures</li>
+                </ul>
+            </div>
+            
+            <div class="benefit-card">
+                <div class="benefit-icon">
+                    <i class="fas fa-home"></i>
+                </div>
+                <h3>Property Protection</h3>
+                <p>Protect your home and belongings from fire, theft, natural disasters, and other perils. Secure your biggest investment.</p>
+                <ul class="benefit-list">
+                    <li>Structure and content coverage</li>
+                    <li>Natural calamity protection</li>
+                    <li>Theft and burglary coverage</li>
+                </ul>
+            </div>
+            
+            <div class="benefit-card">
+                <div class="benefit-icon">
+                    <i class="fas fa-plane-departure"></i>
+                </div>
+                <h3>Travel Safety</h3>
+                <p>Travel worry-free with coverage for trip cancellations, medical emergencies abroad, lost baggage, and flight delays.</p>
+                <ul class="benefit-list">
+                    <li>International medical coverage</li>
+                    <li>Trip cancellation protection</li>
+                    <li>Lost baggage insurance</li>
+                </ul>
+            </div>
+            
+            <div class="benefit-card">
+                <div class="benefit-icon">
+                    <i class="fas fa-taxi"></i>
+                </div>
+                <h3>Tax Benefits</h3>
+                <p>Save taxes under Section 80D for health insurance premiums and enjoy deductions for other eligible insurance products.</p>
+                <ul class="benefit-list">
+                    <li>Health insurance tax savings</li>
+                    <li>Preventive health check-ups</li>
+                    <li>Senior citizen benefits</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Why Choose Us Section -->
+<section class="why-choose-section">
+    <div class="container">
+        <div class="section-header">
+            <h2>Why Choose Future Asset for General Insurance?</h2>
+            <p>Your trusted partner for comprehensive asset protection</p>
+        </div>
+        <div class="why-choose-content">
+            <div class="why-choose-text">
+                <div class="expertise-item">
+                    <div class="expertise-icon">
+                        <i class="fas fa-balance-scale"></i>
+                    </div>
+                    <div class="expertise-content">
+                        <h3>Multi-Company Comparison</h3>
+                        <p>We compare policies from 25+ insurers to find you the best coverage at the most competitive premium rates.</p>
+                    </div>
+                </div>
+                
+                <div class="expertise-item">
+                    <div class="expertise-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <div class="expertise-content">
+                        <h3>Customized Solutions</h3>
+                        <p>Tailored insurance plans based on your specific needs, asset value, and risk profile for optimal protection.</p>
+                    </div>
+                </div>
+                
+                <div class="expertise-item">
+                    <div class="expertise-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <div class="expertise-content">
+                        <h3>24/7 Claims Support</h3>
+                        <p>Round-the-clock assistance for claim intimation, documentation, and follow-up with insurance companies.</p>
+                    </div>
+                </div>
+                
+                <div class="expertise-item">
+                    <div class="expertise-icon">
+                        <i class="fas fa-sync-alt"></i>
+                    </div>
+                    <div class="expertise-content">
+                        <h3>Policy Renewal Reminders</h3>
+                        <p>Timely reminders for policy renewals and assistance with no-claim bonus preservation.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="why-choose-visual">
+                <div class="process-timeline">
+                    <div class="timeline-title">Our Insurance Process</div>
+                    <div class="timeline-steps">
+                        <div class="timeline-step">
+                            <div class="step-marker">1</div>
+                            <div class="step-content">
+                                <h4>Risk Analysis</h4>
+                                <p>Assessing your assets and potential risks</p>
+                            </div>
+                        </div>
+                        <div class="timeline-step">
+                            <div class="step-marker">2</div>
+                            <div class="step-content">
+                                <h4>Policy Comparison</h4>
+                                <p>Comparing 25+ insurers for best options</p>
+                            </div>
+                        </div>
+                        <div class="timeline-step">
+                            <div class="step-marker">3</div>
+                            <div class="step-content">
+                                <h4>Customization</h4>
+                                <p>Tailoring coverage to your specific needs</p>
+                            </div>
+                        </div>
+                        <div class="timeline-step">
+                            <div class="step-marker">4</div>
+                            <div class="step-content">
+                                <h4>Documentation</h4>
+                                <p>Completing all paperwork and formalities</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="trust-indicators">
+            <div class="trust-item">
+                <div class="trust-number">25+</div>
+                <div class="trust-label">Insurance Companies</div>
+            </div>
+            <div class="trust-item">
+                <div class="trust-number">95%</div>
+                <div class="trust-label">Claim Settlement Rate</div>
+            </div>
+            <div class="trust-item">
+                <div class="trust-number">₹10Cr+</div>
+                <div class="trust-label">Claims Processed</div>
+            </div>
+            <div class="trust-item">
+                <div class="trust-number">10K+</div>
+                <div class="trust-label">Happy Customers</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="cta-section" id="consultation">
+    <div class="container">
+        <div class="cta-content">
+            <h2>Get Complete Protection for Your Assets Today</h2>
+            <p>Consult our insurance experts for customized general insurance solutions. Get the right coverage for your health, vehicle, home, and travel needs.</p>
+            <a href="contact.html" class="btn btn-primary btn-large">
+                <i class="fas fa-calendar-check"></i> Book Free Insurance Consultation
+            </a>
+            <p class="cta-note">Free consultation • Best prices • Complete claims support</p>
+        </div>
+    </div>
+</section>
+
+<!-- Footer Section -->
+<footer class="footer-section">
+    <div class="container">
+        <!-- Main Footer Content -->
+        <div class="footer-content">
+            <!-- Company Info -->
+            <div class="footer-col company-info">
+                <div class="footer-logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="logo-text">
+                        <h3>Future Asset</h3>
+                        <p>Financial Services</p>
+                    </div>
+                </div>
+                <p class="company-description">
+                    Your trusted partner for comprehensive financial planning, 
+                    wealth management, and long-term financial security.
+                </p>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <span class="contact-label">Address</span>
+                            <span class="contact-value">Shop No 17, John Desikar Street, Nanganallur, Chennai – 600061</span>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <span class="contact-label">Phone</span>
+                            <a href="tel:+919841111406" class="contact-value">+91 98411 11406</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <span class="contact-label">Email</span>
+                            <a href="mailto:veeramani@futureasset.co.in" class="contact-value">veeramani@futureasset.co.in</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Quick Links -->
+            <div class="footer-col quick-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                    <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                    <li><a href="index.html#services"><i class="fas fa-chevron-right"></i> Services</a></li>
+                    <li><a href="index.html#why-choose"><i class="fas fa-chevron-right"></i> Why Choose Us</a></li>
+                    <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                </ul>
+            </div>
+            
+            <!-- Services Links -->
+            <div class="footer-col services-links">
+                <h4>Our Services</h4>
+                <ul>
+                    <li><a href="mutual-fund.html"><i class="fas fa-chart-line"></i> Mutual Funds</a></li>
+                    <li><a href="fixed-deposits.html"><i class="fas fa-piggy-bank"></i> Fixed Deposits</a></li>
+                    <li><a href="life-insurance.html"><i class="fas fa-shield-alt"></i> Life Insurance</a></li>
+                    <li><a href="general-insurance.html"><i class="fas fa-car-crash"></i> General Insurance</a></li>
+                    <li><a href="government-bonds.html"><i class="fas fa-landmark"></i> GOI Bonds</a></li>
+                    <li><a href="tax-saving.html"><i class="fas fa-file-invoice-dollar"></i> Tax Saving Schemes</a></li>
+                </ul>
+            </div>
+            
+            <!-- Business Hours -->
+            <div class="footer-col business-hours">
+                <h4>Business Hours</h4>
+                <div class="hours-list">
+                    <div class="hour-item">
+                        <span class="day">Monday - Friday</span>
+                        <span class="time">9:30 AM - 6:30 PM</span>
+                    </div>
+                    <div class="hour-item">
+                        <span class="day">Saturday</span>
+                        <span class="time">10:00 AM - 4:00 PM</span>
+                    </div>
+                    <div class="hour-item">
+                        <span class="day">Sunday</span>
+                        <span class="time">By Appointment Only</span>
+                    </div>
+                </div>
+                <div class="certification-badges">
+                    
+                    <div class="badge">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>AMFI Certified</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Footer Divider -->
+        <div class="footer-divider"></div>
+        
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <div class="copyright">
+                <p>&copy; <span id="currentYear"></span> Future Asset Financial Services. All Rights Reserved.  Developed by
+  <a href="https://amplepro.in" target="_blank" rel="noopener noreferrer">
+    <img 
+      src="image (6).png" 
+      alt="AmplePro Technologies" 
+      style="width:20px; height:20px; vertical-align:middle;"
+    >
+  </a></p>
+            </div>
+            <div class="footer-legal">
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="terms.html">Terms of Service</a>
+                <a href="disclaimer.html">Disclaimer</a>
+            </div>
+            <div class="social-links">
+                <a href="#" class="social-link" aria-label="Facebook">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="#" class="social-link" aria-label="Twitter">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="#" class="social-link" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a href="#" class="social-link" aria-label="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+               <a href="https://wa.me/919841111406" 
+   class="social-link" 
+   aria-label="WhatsApp" 
+   target="_blank" 
+   rel="noopener">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+            </div>
+        </div>
+    </div>
+    
+    <!-- Back to Top Button -->
+    <button class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+</footer>
+
+    <script src="script.js"></script>
+    <script src="mutual.js"></script>
+    <script src="navbar.js"></script>
+    <script>
+        // Scroll animation trigger
+function animateOnScroll() {
+    const elements = document.querySelectorAll('[data-animate], .animate-on-scroll');
+    
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('animate', 'animated');
+            }
+        });
+    }, {
+        threshold: 0.1,
+        rootMargin: '50px'
+    });
+    
+    elements.forEach(element => observer.observe(element));
+}
+
+// Initialize animations when DOM is loaded
+document.addEventListener('DOMContentLoaded', function() {
+    animateOnScroll();
+    
+    // Add animation delays for staggered items
+    const staggerItems = document.querySelectorAll('.benefit-card, .feature-item, .step, .expertise-item');
+    staggerItems.forEach((item, index) => {
+        item.style.setProperty('--index', index);
+    });
+    
+    // Parallax effect for hero section
+    window.addEventListener('scroll', function() {
+        const scrolled = window.pageYOffset;
+        const hero = document.querySelector('.service-hero');
+        if (hero) {
+            hero.style.transform = `translateY(${scrolled * 0.05}px)`;
+        }
+    });
+});
+    </script>
+    <script src="innerloader.js"></script>
+    
+<!-- Just use this HTML and CSS - no JavaScript needed -->
+<div class="whatsapp-float">
+    <a href="https://wa.me/919841111406" target="_blank" rel="noopener noreferrer" class="whatsapp-link">
+        <div class="whatsapp-icon">
+            <i class="fab fa-whatsapp"></i>
+        </div>
+    </a>
+</div>
+</body>
+</html>

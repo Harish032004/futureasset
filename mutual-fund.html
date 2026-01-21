@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mutual Funds | Future Asset Financial Services</title>
+    <meta name="description" content="Expert mutual fund investment solutions for long-term wealth creation. Diversify your portfolio with professionally managed funds.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Source+Sans+Pro:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="mutual.css">
+    <link rel="stylesheet" href="footer.css">
+    <link rel="stylesheet" href="navbar.css">
+    <link rel="stylesheet" href="innerloader.css">
+</head>
+<body>
+
+      <!-- Premium Inner Page Loader -->
+<div class="premium-loader" id="premiumLoader">
+    <div class="premium-loader-container">
+        <!-- Segmented Progress Ring -->
+        <div class="progress-ring-wrapper">
+            <div class="segmented-ring">
+                <svg width="120" height="120" viewBox="0 0 120 120">
+                    <defs>
+                        <linearGradient id="ringGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#00A878"/>
+                            <stop offset="100%" stop-color="#1E6FD9"/>
+                        </linearGradient>
+                    </defs>
+                    <circle class="ring-background" cx="60" cy="60" r="56" stroke-width="4"/>
+                    <circle class="ring-segment segment-1" cx="60" cy="60" r="56" stroke-width="4"/>
+                    <circle class="ring-segment segment-2" cx="60" cy="60" r="56" stroke-width="4"/>
+                    <circle class="ring-segment segment-3" cx="60" cy="60" r="56" stroke-width="4"/>
+                    <circle class="ring-segment segment-4" cx="60" cy="60" r="56" stroke-width="4"/>
+                </svg>
+            </div>
+        </div>
+
+        <!-- Interlocking Geometric Shapes -->
+        <div class="geometric-shapes">
+            <div class="shape-container">
+                <div class="shape shape-square">
+                    <div class="shape-inner"></div>
+                </div>
+                <div class="shape shape-circle">
+                    <div class="shape-inner"></div>
+                </div>
+                <div class="shape shape-triangle">
+                    <div class="shape-inner"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Loading Text -->
+        <div class="premium-loader-text">
+            <div class="loader-title">
+                <span class="title-part">Loading</span>
+                <span class="title-dots">
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </span>
+            </div>
+            <div class="loader-subtitle">Securing Your Assets</div>
+        </div>
+
+        <!-- Progress Indicator -->
+        <div class="premium-progress">
+            <div class="progress-container">
+                <div class="progress-track">
+                    <div class="progress-fill"></div>
+                    <div class="progress-glow"></div>
+                </div>
+                <div class="progress-percentage">
+                    <span class="percentage-number">0</span><span class="percentage-symbol">%</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+  <header class="site-header">
+        <nav class="navbar" id="navbar">
+            <div class="container nav-container">
+               <!-- Replace the entire nav-logo section with this: -->
+<a href="index.html" class="nav-logo">
+    <!-- Option 1: If you have an image logo -->
+   
+   <div class="logo-container">
+        <img src="logo.jpeg" alt="Logo" class="logo-icon">
+        <div class="logo-text">
+            <h1 class="client-name">Future Asset</h1>
+            <p class="client-tagline">Financial Services</p>
+        </div>
+    </div> 
+</a>
+                <!-- Desktop Navigation -->
+                <div class="desktop-nav">
+                    <ul class="nav-list">
+                        <li class="nav-item">
+                            <a href="index.html" class="nav-link">
+                                <span class="nav-icon"><i class="fas fa-home"></i></span>
+                                <span class="nav-text">Home</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="about.html" class="nav-link">
+                                <span class="nav-icon"><i class="fas fa-building"></i></span>
+                                <span class="nav-text">About</span>
+                            </a>
+                        </li>
+                        
+                        <!-- Services Dropdown -->
+                        <li class="nav-item dropdown" id="servicesDropdown">
+                            <button class="dropdown-toggle" id="desktopDropdownToggle">
+                                <span class="nav-icon"><i class="fas fa-chart-pie"></i></span>
+                                <span class="nav-text">Services</span>
+                                <span class="dropdown-arrow">
+                                    <i class="fas fa-chevron-down"></i>
+                                </span>
+                            </button>
+                            <ul class="dropdown-menu" id="desktopDropdownMenu">
+                                <li>
+                                    <a href="mutual-fund.html" class="dropdown-item">
+                                        <i class="fas fa-chart-line"></i>
+                                        Mutual Funds
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="fixed-deposits.html" class="dropdown-item">
+                                        <i class="fas fa-piggy-bank"></i>
+                                        Fixed Deposits
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="life-insurance.html" class="dropdown-item">
+                                        <i class="fas fa-shield-alt"></i>
+                                        Life Insurance
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="general-insurance.html" class="dropdown-item">
+                                        <i class="fas fa-car-crash"></i>
+                                        General Insurance
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="government-bonds.html" class="dropdown-item">
+                                        <i class="fas fa-landmark"></i>
+                                        GOI Bonds
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="tax-saving.html" class="dropdown-item">
+                                        <i class="fas fa-file-invoice-dollar"></i>
+                                        Tax Saving Schemes
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+                        
+                        <li class="nav-item">
+                            <a href="contact.html" class="nav-link">
+                                <span class="nav-icon"><i class="fas fa-phone"></i></span>
+                                <span class="nav-text">Contact</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Mobile Navigation Toggle -->
+                <button class="mobile-toggle" id="mobileToggle">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+            </div>
+        </nav>
+
+        <!-- Mobile Navigation (Now inside header) -->
+        <div class="mobile-nav" id="mobileNav">
+            <div class="mobile-nav-header">
+    <div class="mobile-logo">
+        <!-- Option 1: Client Logo Image -->
+        <img src="logo.jpeg" alt="future asset" class="mobile-client-logo">
+        <div class="logo-text">
+            <h1 class="client-name">Future Asset</h1>
+            <p class="client-tagline">Financial Services</p>
+        </div>
+        
+        <!-- Option 2: If you want just text -->
+        <!-- <span class="client-name-mobile">Your Client Name</span> -->
+        
+        <!-- Option 3: Keep SVG but update client name -->
+        <!-- 
+        <div class="logo-visual">
+            <div class="logo-gradient">
+                <svg width="32" height="32" viewBox="0 0 40 40">
+                    <path d="M20,5 L35,15 L35,35 L20,35 L5,25 L5,15 Z" fill="url(#logoGradient)" />
+                    <path d="M15,20 L25,20 L25,30 L15,30 Z" fill="#FFFFFF" opacity="0.9" />
+                </svg>
+            </div>
+        </div>
+        <span class="client-name-mobile">Your Client</span>
+        -->
+    </div>
+  
+                <button class="mobile-close" id="mobileClose">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            
+            <ul class="mobile-nav-list">
+                <li class="mobile-nav-item">
+                    <a href="index.html" class="mobile-nav-link">
+                        <i class="fas fa-home"></i>
+                        Home
+                    </a>
+                </li>
+                <li class="mobile-nav-item">
+                    <a href="about.html" class="mobile-nav-link">
+                        <i class="fas fa-building"></i>
+                        About
+                    </a>
+                </li>
+                
+                <!-- Mobile Services Dropdown -->
+                <li class="mobile-nav-item dropdown-item">
+                    <button class="mobile-dropdown-toggle" id="mobileDropdownToggle">
+                        <span>
+                            <i class="fas fa-chart-pie"></i>
+                            Services
+                        </span>
+                        <span class="mobile-dropdown-icon">
+                            <i class="fas fa-plus"></i>
+                        </span>
+                    </button>
+                    <ul class="mobile-dropdown-menu" id="mobileDropdownMenu">
+                        <li>
+                            <a href="mutual-fund.html" class="mobile-dropdown-link">
+                                Mutual Funds
+                            </a>
+                        </li>
+                        <li>
+                            <a href="fixed-deposit.html" class="mobile-dropdown-link">
+                                Fixed Deposits
+                            </a>
+                        </li>
+                        <li>
+                            <a href="life-insurance.html" class="mobile-dropdown-link">
+                                Life Insurance
+                            </a>
+                        </li>
+                        <li>
+                            <a href="general-insurance.html" class="mobile-dropdown-link">
+                                General Insurance
+                            </a>
+                        </li>
+                        <li>
+                            <a href="government-bonds.html" class="mobile-dropdown-link">
+                                GOI Bonds
+                            </a>
+                        </li>
+                        <li>
+                            <a href="tax-saving.html" class="mobile-dropdown-link">
+                                Tax Saving Schemes
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+                
+                <li class="mobile-nav-item">
+                    <a href="contact.html" class="mobile-nav-link">
+                        <i class="fas fa-phone"></i>
+                        Contact
+                    </a>
+                </li>
+            </ul>
+            
+            <div class="mobile-contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <span>+91 98411 11406</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>veeramani@futureasset.co.in</span>
+                </div>
+            </div>
+        </div>
+    </header>
+  <!-- Service Hero Section -->
+    <section class="service-hero mutual-funds-hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Mutual Funds</h1>
+                <p class="hero-subtitle">Smart Investing for Long-Term Wealth Creation</p>
+                <p class="hero-description">Professional portfolio management, diversification, and systematic wealth building through expert-curated mutual fund solutions.</p>
+                <div class="hero-cta">
+                    <a href="#consultation" class="btn btn-primary">Start Your Investment Journey</a>
+                    <a href="#how-it-works" class="btn btn-outline">Learn How It Works</a>
+                </div>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <div class="stat-number">15+</div>
+                    <div class="stat-label">Years Experience</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">5000+</div>
+                    <div class="stat-label">Clients Trust Us</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">₹50Cr+</div>
+                    <div class="stat-label">Assets Managed</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What are Mutual Funds Section -->
+    <section class="explanation-section" id="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <h2>What Are Mutual Funds?</h2>
+                <p>Understanding the foundation of smart investing</p>
+            </div>
+            <div class="explanation-content">
+                <div class="explanation-text">
+                    <h3>Pooled Investment Vehicles</h3>
+                    <p>Mutual funds are investment vehicles that pool money from multiple investors to purchase a diversified portfolio of stocks, bonds, or other securities. This pooling mechanism allows individual investors to access professional portfolio management and diversification that would be difficult to achieve independently.</p>
+                    
+                    <div class="feature-list">
+                        <div class="feature-item">
+                            <i class="fas fa-users"></i>
+                            <div>
+                                <h4>Collective Investing</h4>
+                                <p>Multiple investors contribute to a common fund managed by professionals</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-chart-pie"></i>
+                            <div>
+                                <h4>Professional Management</h4>
+                                <p>Expert fund managers make investment decisions based on research</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-balance-scale"></i>
+                            <div>
+                                <h4>Diversification</h4>
+                                <p>Risk is spread across multiple securities and sectors</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="explanation-visual">
+                    <div class="visual-card">
+                        <div class="visual-title">How Mutual Funds Work</div>
+                        <div class="visual-steps">
+                            <div class="step">
+                                <div class="step-number">1</div>
+                                <div class="step-content">
+                                    <h4>Investors Contribute</h4>
+                                    <p>Multiple investors pool their money</p>
+                                </div>
+                            </div>
+                            <div class="step">
+                                <div class="step-number">2</div>
+                                <div class="step-content">
+                                    <h4>Professional Management</h4>
+                                    <p>Fund managers invest in diverse securities</p>
+                                </div>
+                            </div>
+                            <div class="step">
+                                <div class="step-number">3</div>
+                                <div class="step-content">
+                                    <h4>Returns Generated</h4>
+                                    <p>Investments grow over time</p>
+                                </div>
+                            </div>
+                            <div class="step">
+                                <div class="step-number">4</div>
+                                <div class="step-content">
+                                    <h4>Investors Benefit</h4>
+                                    <p>Returns distributed proportionally</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="benefits-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Benefits of Mutual Fund Investing</h2>
+                <p>Why mutual funds are ideal for long-term wealth creation</p>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Diversification</h3>
+                    <p>Spread your investment across multiple companies and sectors to reduce risk. One security's poor performance won't significantly impact your overall portfolio.</p>
+                    <ul class="benefit-list">
+                        <li>Risk reduction through varied holdings</li>
+                        <li>Exposure to multiple industries</li>
+                        <li>Geographic diversification options</li>
+                    </ul>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3>Professional Management</h3>
+                    <p>Access expert fund managers who conduct thorough research and make informed investment decisions on your behalf.</p>
+                    <ul class="benefit-list">
+                        <li>Expert research and analysis</li>
+                        <li>Continuous portfolio monitoring</li>
+                        <li>Strategic asset allocation</li>
+                    </ul>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Potential Returns</h3>
+                    <p>Historically, mutual funds have delivered competitive returns over the long term, often outperforming traditional savings instruments.</p>
+                    <ul class="benefit-list">
+                        <li>Market-linked returns</li>
+                        <li>Compounding growth</li>
+                        <li>Dividend reinvestment options</li>
+                    </ul>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-rupee-sign"></i>
+                    </div>
+                    <h3>Affordability</h3>
+                    <p>Start with small investments and benefit from economies of scale that would be impossible to achieve individually.</p>
+                    <ul class="benefit-list">
+                        <li>Low minimum investment</li>
+                        <li>SIP options from ₹500/month</li>
+                        <li>Cost-effective diversification</li>
+                    </ul>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-universal-access"></i>
+                    </div>
+                    <h3>Liquidity</h3>
+                    <p>Easy entry and exit options with most mutual funds offering daily liquidity, unlike other long-term investments.</p>
+                    <ul class="benefit-list">
+                        <li>Daily NAV calculation</li>
+                        <li>Quick redemption process</li>
+                        <li>Systematic withdrawal plans</li>
+                    </ul>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-file-invoice-dollar"></i>
+                    </div>
+                    <h3>Tax Efficiency</h3>
+                    <p>Benefit from tax-saving mutual funds (ELSS) and favorable long-term capital gains tax treatment for equity funds.</p>
+                    <ul class="benefit-list">
+                        <li>ELSS with ₹1.5L deduction</li>
+                        <li>Indexation benefits for debt funds</li>
+                        <li>Efficient tax planning</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-choose-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Choose Future Asset for Mutual Funds?</h2>
+                <p>Our expertise makes the difference in your investment journey</p>
+            </div>
+            <div class="why-choose-content">
+                <div class="why-choose-text">
+                    <div class="expertise-item">
+                        <div class="expertise-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <div class="expertise-content">
+                            <h3>Registered Advisors</h3>
+                            <p>We operate with complete transparency and regulatory compliance as certified registered investment advisors.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="expertise-item">
+                        <div class="expertise-icon">
+                            <i class="fas fa-user-check"></i>
+                        </div>
+                        <div class="expertise-content">
+                            <h3>Personalized Portfolio Design</h3>
+                            <p>Every investment plan is customized based on your risk profile, financial goals, and time horizon.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="expertise-item">
+                        <div class="expertise-icon">
+                            <i class="fas fa-chart-bar"></i>
+                        </div>
+                        <div class="expertise-content">
+                            <h3>Regular Performance Review</h3>
+                            <p>Quarterly portfolio reviews and rebalancing to ensure your investments stay aligned with your goals.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="expertise-item">
+                        <div class="expertise-icon">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <div class="expertise-content">
+                            <h3>Transparent Fee Structure</h3>
+                            <p>No hidden charges. We believe in complete transparency about all costs associated with your investments.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="why-choose-visual">
+                    <div class="process-timeline">
+                        <div class="timeline-title">Our Investment Process</div>
+                        <div class="timeline-steps">
+                            <div class="timeline-step">
+                                <div class="step-marker">1</div>
+                                <div class="step-content">
+                                    <h4>Financial Assessment</h4>
+                                    <p>Understanding your goals and risk appetite</p>
+                                </div>
+                            </div>
+                            <div class="timeline-step">
+                                <div class="step-marker">2</div>
+                                <div class="step-content">
+                                    <h4>Portfolio Design</h4>
+                                    <p>Creating a customized investment plan</p>
+                                </div>
+                            </div>
+                            <div class="timeline-step">
+                                <div class="step-marker">3</div>
+                                <div class="step-content">
+                                    <h4>Implementation</h4>
+                                    <p>Executing the investment strategy</p>
+                                </div>
+                            </div>
+                            <div class="timeline-step">
+                                <div class="step-marker">4</div>
+                                <div class="step-content">
+                                    <h4>Regular Monitoring</h4>
+                                    <p>Continuous review and adjustments</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="trust-indicators">
+                <div class="trust-item">
+                    <div class="trust-number">15+</div>
+                    <div class="trust-label">Years of Experience</div>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-number">5000+</div>
+                    <div class="trust-label">Satisfied Clients</div>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-number">₹50Cr+</div>
+                    <div class="trust-label">Assets Under Guidance</div>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-number">24+</div>
+                    <div class="trust-label">AMC Partnerships</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section" id="consultation">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Start Your Wealth Creation Journey Today</h2>
+                <p>Get personalized mutual fund investment advice from our certified financial advisors. Schedule a free consultation to understand how mutual funds can help achieve your financial goals.</p>
+                <a href="contact.html" class="btn btn-primary btn-large">
+                    <i class="fas fa-calendar-check"></i> Schedule Free Consultation
+                </a>
+                <p class="cta-note">No obligation • Expert advice • Personalized planning</p>
+            </div>
+        </div>
+    </section>
+
+    
+<!-- Footer Section -->
+<footer class="footer-section">
+    <div class="container">
+        <!-- Main Footer Content -->
+        <div class="footer-content">
+            <!-- Company Info -->
+            <div class="footer-col company-info">
+                <div class="footer-logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="logo-text">
+                        <h3>Future Asset</h3>
+                        <p>Financial Services</p>
+                    </div>
+                </div>
+                <p class="company-description">
+                    Your trusted partner for comprehensive financial planning, 
+                    wealth management, and long-term financial security.
+                </p>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <span class="contact-label">Address</span>
+                            <span class="contact-value">Shop No 17, John Desikar Street, Nanganallur, Chennai – 600061</span>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <span class="contact-label">Phone</span>
+                            <a href="tel:+919841111406" class="contact-value">+91 98411 11406</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <span class="contact-label">Email</span>
+                            <a href="mailto:veeramani@futureasset.co.in" class="contact-value">veeramani@futureasset.co.in</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Quick Links -->
+            <div class="footer-col quick-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                    <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                    <li><a href="index.html#><i class="fas fa-chevron-right"></i> Services</a></li>
+                    <li><a href="index.html#why-choose"><i class="fas fa-chevron-right"></i> Why Choose Us</a></li>
+                    <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                </ul>
+            </div>
+            
+            <!-- Services Links -->
+            <div class="footer-col services-links">
+                <h4>Our Services</h4>
+                <ul>
+                    <li><a href="mutual-fund.html"><i class="fas fa-chart-line"></i> Mutual Funds</a></li>
+                    <li><a href="fixed-deposits.html"><i class="fas fa-piggy-bank"></i> Fixed Deposits</a></li>
+                    <li><a href="life-insurance.html"><i class="fas fa-shield-alt"></i> Life Insurance</a></li>
+                    <li><a href="general-insurance.html"><i class="fas fa-car-crash"></i> General Insurance</a></li>
+                    <li><a href="government-bonds.html"><i class="fas fa-landmark"></i> GOI Bonds</a></li>
+                    <li><a href="tax-saving.html"><i class="fas fa-file-invoice-dollar"></i> Tax Saving Schemes</a></li>
+                </ul>
+            </div>
+            
+            <!-- Business Hours -->
+            <div class="footer-col business-hours">
+                <h4>Business Hours</h4>
+                <div class="hours-list">
+                    <div class="hour-item">
+                        <span class="day">Monday - Friday</span>
+                        <span class="time">9:30 AM - 6:30 PM</span>
+                    </div>
+                    <div class="hour-item">
+                        <span class="day">Saturday</span>
+                        <span class="time">10:00 AM - 4:00 PM</span>
+                    </div>
+                    <div class="hour-item">
+                        <span class="day">Sunday</span>
+                        <span class="time">By Appointment Only</span>
+                    </div>
+                </div>
+                <div class="certification-badges">
+                    
+                    <div class="badge">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>AMFI Certified</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Footer Divider -->
+        <div class="footer-divider"></div>
+        
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <div class="copyright">
+                <p>&copy; <span id="currentYear"></span> Future Asset Financial Services. All Rights Reserved.
+                 Developed by
+  <a href="https://amplepro.in" target="_blank" rel="noopener noreferrer">
+    <img 
+      src="image (6).png" 
+      alt="AmplePro Technologies" 
+      style="width:20px; height:20px; vertical-align:middle;"
+    >
+  </a>
+</p>
+            </div>
+            <div class="footer-legal">
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="terms.html">Terms of Service</a>
+                <a href="disclaimer.html">Disclaimer</a>
+            </div>
+            <div class="social-links">
+                <a href="#" class="social-link" aria-label="Facebook">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="#" class="social-link" aria-label="Twitter">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="#" class="social-link" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a href="#" class="social-link" aria-label="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+               <a href="https://wa.me/919841111406" 
+   class="social-link" 
+   aria-label="WhatsApp" 
+   target="_blank" 
+   rel="noopener">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+            </div>
+        </div>
+    </div>
+    
+    <!-- Back to Top Button -->
+    <button class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+</footer>
+
+    <script src="script.js"></script>
+    <script src="mutual.js"></script>
+    <script src="navbar.js"></script>
+    <script src="innerloader.js"></script>
+    <script>
+        // Scroll animation trigger
+function animateOnScroll() {
+    const elements = document.querySelectorAll('[data-animate], .animate-on-scroll');
+    
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('animate', 'animated');
+            }
+        });
+    }, {
+        threshold: 0.1,
+        rootMargin: '50px'
+    });
+    
+    elements.forEach(element => observer.observe(element));
+}
+
+// Initialize animations when DOM is loaded
+document.addEventListener('DOMContentLoaded', function() {
+    animateOnScroll();
+    
+    // Add animation delays for staggered items
+    const staggerItems = document.querySelectorAll('.benefit-card, .feature-item, .step, .expertise-item');
+    staggerItems.forEach((item, index) => {
+        item.style.setProperty('--index', index);
+    });
+    
+    // Parallax effect for hero section
+    window.addEventListener('scroll', function() {
+        const scrolled = window.pageYOffset;
+        const hero = document.querySelector('.service-hero');
+        if (hero) {
+            hero.style.transform = `translateY(${scrolled * 0.05}px)`;
+        }
+    });
+});
+    </script>
+    
+<!-- Just use this HTML and CSS - no JavaScript needed -->
+<div class="whatsapp-float">
+    <a href="https://wa.me/919841111406" target="_blank" rel="noopener noreferrer" class="whatsapp-link">
+        <div class="whatsapp-icon">
+            <i class="fab fa-whatsapp"></i>
+        </div>
+    </a>
+</div>
+</body>
+</html>
